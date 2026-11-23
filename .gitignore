@@ -1,0 +1,34 @@
+# Local configuration and secrets
+config.sh
+api_keys.env
+agentflow/.env
+**/agentflow/.env
+
+# Environments and model cache (paths set in config.sh; defaults inside the repository)
+envs/
+hf_cache/
+
+# Experiment outputs: results, question logs, job logs, caches, built stores
+plandb/test/*/results/
+plandb/test/*/logs/
+plandb/test/*/cache/
+baseline/test/*/results/
+baseline/test/*/logs/
+baseline/test/*/cache/
+plandb/agentflow_benchmarks_*.log
+baseline/agentflow_benchmarks_*.log
+plandb/test/tree_reuse/*/
+logs/
+
+# Analysis outputs
+analysis/output/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+
+# The paper's runs, unpacked from paper_data/runs/ (analysis/unpack_paper_runs.sh)
+paper_runs/
+analysis/output_paper/

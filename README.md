@@ -1,2 +1,333 @@
 # PlanDB-A-Database-for-LLM-Planning-and-Tool-Call-Traces
+
 The codebase contains a prototype of PlanDB for submission at ICDE 2027. The codebase runs experiments using the AgentFlow framework. It also scores trajectories, builds the plan store and facilitates the reuse of saved plans.
+
+This repository is the artifact of the paper. It holds everything needed to reproduce the paper's results section: the code of the 14 experiment runs, the scripts that build the plan stores, the three datasets, and the scripts that build the accuracy table and the cost figure (input tokens, output tokens, LLM calls and inference time).
+
+## Contents
+
+- [Overview](#overview)
+- [Repository layout](#repository-layout)
+- [Requirements](#requirements)
+- [Setup](#setup)
+- [Analyzing the paper's runs without a GPU](#analyzing-the-papers-runs-without-a-gpu)
+- [Running the experiments](#running-the-experiments)
+- [Analyzing the results](#analyzing-the-results)
+- [Checks that need no GPU](#checks-that-need-no-gpu)
+- [Differences from the paper's setup](#differences-from-the-papers-setup)
+- [Troubleshooting](#troubleshooting)
+
+## Overview
+
+Every run solves 370 math questions: 30 from AIME 2024, 40 from AMC 2023 and 300 from Game of 24. All agents of AgentFlow (planner, executor, verifier, generator) use Qwen3.8-27B in BF16 with thinking disabled, served locally by two vLLM servers: one answers the main planner, the other every other agent and the tools. Every agent samples with temperature 0 and frequency penalty 0, every reply is limited to 8,192 output tokens, and a question is limited to 10 steps and 720 seconds.
+
+The 14 runs, in the order `experiments/run_all.sh` runs them:
+
+| # | Run | Name in the paper | Code | Plan store | Choice rule | Backtracking |
+|---|---|---|---|---|---|---|
+| 1 | Baseline | Baseline | `baseline/` (AgentFlow without the IR) | – | – | – |
+| 2 | C0 | (store source) | `plandb/` (AgentFlow with the IR) | – (no reuse) | – | – |
+| | *build the stores from C0* | | | | | |
+| 3, 4 | C_all, runs 1 and 2 | Uniform | `plandb/` | `store.json` | uniform | no |
+| 5, 6 | C_all_bt, runs 1 and 2 | Uniform + BT | `plandb/` | `store.json` | uniform | yes |
+| 7, 8 | C_scheme1, runs 1 and 2 | Scheme 1 | `plandb/` | `store_scored.json` | scheme 1 | no |
+| 9, 10 | C_scheme1_bt, runs 1 and 2 | Scheme 1 + BT | `plandb/` | `store_scored.json` | scheme 1 | yes |
+| 11, 12 | C_scheme2, runs 1 and 2 | Scheme 2 | `plandb/` | `store_scored.json` | scheme 2 | no |
+| 13, 14 | C_scheme2_bt, runs 1 and 2 | Scheme 2 + BT | `plandb/` | `store_scored.json` | scheme 2 | yes |
+
+- **Baseline** runs the original AgentFlow, without the intermediate representation (IR) and without reuse.
+- **C0** runs AgentFlow with the IR but without reuse. Its trajectories build the plan store; the paper does not report it as a configuration.
+- The **reuse runs** read the store built from C0. A question whose abstract query matches a stored tree follows the tree: at each node it chooses one of the usable children, uniformly at random (uniform) or by the node scores (scheme 1 pools the trajectories' statistics; scheme 2 weights them by the similarity of their REL/FUNC labels). A step forced from the tree skips the planner's next-step call. With backtracking, a failed forced step (tool error, verifier reply without output values, no requested output bound) or a node without a usable child sends the walk back to the nearest ancestor with an untried usable child. Every reuse run uses reuse experiment `all`: a question may follow any stored path, its own included. The run number seeds the random choices, so the two runs of a configuration can differ; the paper reports their mean.
+
+Dependencies: runs 3 to 14 read a store built from C0 (run 2), and runs 7 to 14 read the scored store. The baseline depends on nothing. The reuse runs do not read one another.
+
+## Repository layout
+
+```
+config.example.sh          configuration template (paths, GPUs); copy to config.sh
+api_keys.example.env       API keys of the two search tools; copy to api_keys.env
+setup/                     builds the three Python environments and downloads the model
+serve/                     starts and stops the two vLLM servers
+experiments/
+  run_all.sh               the 14 runs, one after another, and the stores in between
+  run_benchmarks.sh        one run (AIME24, AMC23, Game of 24) with one code tree and one set of options
+  build_stores.sh          every plan store from C0 (store.json, store_scored.json, store_bindings.json)
+  check_backtracking.sh    checks that the backtracking runs saw every failed step
+analysis/
+  run_analysis.sh          all tables and the figure, from the 14 runs (local runs, or the paper's)
+  unpack_paper_runs.sh     unpacks the paper's runs into paper_runs/
+  cost_bars.py             the cost figure and its tables
+  layout_extra_tokens.py   output tokens lost to JSON whitespace (input of cost_bars.py)
+datasets/                  aime24, amc23, gameof24 (data.json each); linked into both code trees
+paper_data/
+  runs/                    raw outputs of the paper's 14 runs, one .tar.xz per run (16 MB in all)
+  tokens/                  token counts of the paper's runs, counted on the cluster (CSV)
+  stores/                  the plan stores built from the paper's C0
+plandb/                    AgentFlow with the IR, the plan store and plan reuse
+  agentflow/agentflow/     the agent framework (planner, executor, verifier, memory, tools, LLM engine)
+    models/ir/             IR: schema, validation, canonicalization, runtime, prompts;
+                           reuse.py: plan store (build_store, score_store), tree walk, choice rules, backtracking
+  test/solve.py            solves one question (the step loop)
+  test/<benchmark>/run.sh  solves every question of a benchmark (4 at a time) for one run
+  test/benchmark_options.sh  options shared by run.sh and the experiment scripts
+  test/tree_reuse/         build_store.py, score_store.py (offline node scoring), triggers.py
+  test/run_stats/          offline scorer and run statistics (accuracy, tokens, LLM calls, time)
+  tests/                   unit tests of the IR and the plan store
+baseline/                  the original AgentFlow (no IR), with the same model, tools and limits
+```
+
+Both code trees keep AgentFlow's layout (`agentflow/agentflow/...`, `test/...`). Only the parts the experiments use are included: the training framework of AgentFlow, the other benchmarks, and the LLM engines of other providers are left out.
+
+## Requirements
+
+**Hardware.** A Linux machine with four NVIDIA GPUs with 80 GB of memory each (A100 80 GB or H100), preferably connected by NVLink, as in the paper. Each of the two servers holds a full copy of the model (about 56 GB of weights) on two GPUs with tensor parallelism: GPUs 0 and 1 serve the agents, GPUs 2 and 3 the planner (`AGENTS_GPUS="0,1"`, `PLANNER_GPUS="2,3"` in `config.sh`). With only two GPUs, one per server works too (`AGENTS_GPUS="0"`, `PLANNER_GPUS="1"`) but is slower (see [Differences](#differences-from-the-papers-setup)). About 80 GB of free disk for the weights and the three environments, and 8 or more CPU cores.
+
+**Software.**
+- An NVIDIA driver that supports the CUDA version of vLLM 0.26.0's PyTorch build (printed at the end of `setup/setup_vllm_env.sh`; check the driver with `nvidia-smi`). The paper's runs used CUDA 12.8.1.
+- [uv](https://docs.astral.sh/uv/) (the setup installs it with `pip --user` if it is missing; uv also downloads Python 3.11 if needed).
+- `tmux` (the servers run in tmux sessions), GNU `parallel` (each benchmark solves four questions at a time), `curl`, and `python3` for the first uv install.
+- Internet access during setup (packages, model weights) and, during the runs, for the two search tools if their keys are set.
+
+**API keys (optional).** Two of the four tools call external services: the Google search tool (Gemini with Google Search grounding, `GOOGLE_API_KEY`) and the Wikipedia search tool (OpenAI embeddings, `OPENAI_API_KEY`). In the paper's runs the Google search tool was available and was called in about 1% of the tool calls; the Wikipedia tool was never called. Without `GOOGLE_API_KEY` the Google search tool is left out of the toolbox, which can change a few trajectories. The other two tools (generalist and Python) run on the local servers.
+
+**Time.** With two A100 GPUs per server each of the paper's runs took 3.9 to 5.7 hours, about 61 hours for all 14 runs. Expect longer runs with one GPU per server.
+
+The repository's path must not contain spaces.
+
+## Setup
+
+### 1. Configure paths and GPUs
+
+```bash
+cp config.example.sh config.sh
+```
+
+Edit `config.sh`:
+
+| Variable | Meaning | Default |
+|---|---|---|
+| `AGENTFLOW_VENV` | environment of the agents (Python 3.11) | `$REPO_ROOT/envs/agentflow` |
+| `VLLM_VENV` | environment of the model servers (vLLM 0.26.0) | `$REPO_ROOT/envs/vllm` |
+| `ANALYSIS_VENV` | environment of the analysis (tokenizer, matplotlib) | `$REPO_ROOT/envs/analysis` |
+| `HF_HOME` | Hugging Face cache for the weights (about 56 GB) and the tokenizer | `$REPO_ROOT/hf_cache` |
+| `PYTHON311` | a Python 3.11 interpreter; empty lets uv find or download one | empty |
+| `ENV_HOOK` | shell commands run first, e.g. `module load cuda/12.8` on a cluster | empty |
+| `AGENTS_GPUS`, `PLANNER_GPUS` | GPU ids of each server; the tensor parallel size is the number of ids | `0,1` and `2,3` (paper) |
+| `MAX_MODEL_LEN`, `MAX_NUM_SEQS` | context length and concurrent sequences of each server | 32768, 256 |
+| `GPU_MEMORY_UTILIZATION` | share of GPU memory vLLM may use | 0.9 |
+| `SERVER_TIMEOUT` | seconds to wait for a server to load the model | 1800 |
+
+Paths must be absolute (they may use `$REPO_ROOT` or `$HOME`). The ports are fixed: 8000 for the agents and 8001 for the planner.
+
+### 2. API keys of the search tools (optional)
+
+```bash
+cp api_keys.example.env api_keys.env
+```
+
+Fill in `GOOGLE_API_KEY` (a Gemini API key) and `OPENAI_API_KEY`. Every script exports them. `api_keys.env` is ignored by git.
+
+### 3. Build the environments and download the model
+
+```bash
+bash setup/setup_agentflow_env.sh
+```
+
+```bash
+bash setup/setup_vllm_env.sh
+```
+
+```bash
+bash setup/setup_analysis_env.sh
+```
+
+- `setup_agentflow_env.sh` builds the agents' environment: AgentFlow's dependencies with the versions of the paper's runs (openai 1.75.0, torch 2.7.0 for CUDA 12.8, transformers 4.53.3, vllm 0.9.2, ...). Both code trees run from this one environment; nothing is installed in editable mode (`PYTHONPATH` selects the tree). At the end it checks that both trees import.
+- `setup_vllm_env.sh` builds the serving environment with vLLM 0.26.0 and downloads `Qwen/Qwen3.8-27B` (Apache-2.0, no token needed) to `HF_HOME`. It is separate because the agents' environment pins vLLM 0.9.2, which cannot load Qwen3.8; the agents reach the servers over HTTP.
+- `setup_analysis_env.sh` builds the analysis environment (transformers, tokenizers, jinja2, matplotlib) and loads the Qwen3.8 tokenizer. The analysis can run on another machine than the experiments.
+
+None of the setup steps needs a GPU.
+
+### 4. Start the model servers (smoke test)
+
+```bash
+bash serve/start_servers.sh
+```
+
+The script launches both servers in tmux sessions (`plandb_vllm_planner`, `plandb_vllm_agents`), waits until each answers, and checks the served model names. Server output goes to `logs/vllm_8000.log` and `logs/vllm_8001.log`. `experiments/run_all.sh` starts the servers itself (it reuses running ones), so this step only checks the setup. Stop them with:
+
+```bash
+bash serve/stop_servers.sh
+```
+
+## Analyzing the paper's runs without a GPU
+
+`paper_data/runs/` holds the raw outputs of the paper's 14 runs: for each run, every question's output JSON and log, and the run's job log (one Slurm job per run). The analysis can run on them on any machine with Python 3.11 and uv, without the model, the agents' environment or a GPU:
+
+```bash
+cp config.example.sh config.sh
+```
+
+```bash
+bash setup/setup_analysis_env.sh
+```
+
+```bash
+bash analysis/run_analysis.sh --paper-runs
+```
+
+The last command unpacks the archives into `paper_runs/` (about 860 MB; `analysis/unpack_paper_runs.sh` does only that step), counts the tokens of every agent call with the Qwen3.8-27B tokenizer (only the tokenizer files are downloaded), and writes the tables and the figure to `analysis/output_paper/` (see [Analyzing the results](#analyzing-the-results) for the files). It takes a few minutes. Add `--paper-tokens` to take the tokens from the CSVs counted on the cluster (`paper_data/tokens/`) instead of counting them again; the counts are identical.
+
+The results are the paper's: the accuracy table below, the cost figure and every percentage of the paper's cost section. The archives hold the files as the runs wrote them (only macOS `.DS_Store` files were left out), so some metadata fields and log lines show the cluster's paths; the analysis does not read them. `paper_runs/` has the repository's layout (`baseline/test/<benchmark>/{results,logs}/<folder>/`, `plandb/test/...`), so the store builder and the backtracking check can also be pointed at it.
+
+## Running the experiments
+
+### All 14 runs
+
+```bash
+bash experiments/run_all.sh
+```
+
+The script starts the servers, runs the 14 runs in the order of the table above, builds the plan stores after C0, checks the backtracking runs at the end, and stops the servers. Run it inside `tmux` or `screen`, or with `nohup`, since it takes days:
+
+```bash
+nohup bash experiments/run_all.sh > run_all.log 2>&1 &
+```
+
+Options:
+
+| Option | Effect |
+|---|---|
+| `--from <n>`, `--to <n>` | run only runs n to m of the table (1 to 14); the stores are built before run 3 if they are missing |
+| `--paper-store` | do not build the stores from the local C0; copy the stores built from the paper's C0 (`paper_data/stores/`), so the reuse runs walk exactly the paper's trees |
+| `--keep-servers` | leave the servers running at the end |
+
+**Resuming.** Run the same command again. A finished run is skipped, and an unfinished run continues with the questions that have no output yet (`run.sh` skips every question that has an output file). If a run ends with missing outputs (for example after a server crash), the script stops and says so; rerun it.
+
+**Using the paper's store.** The reuse runs depend on the trees that C0 produced. A new C0 run differs from the paper's in some trajectories, so its trees differ too. To isolate the reuse runs from that variation, use `--paper-store`. Building the store from the paper's C0 outputs with `experiments/build_stores.sh` gives the same trees as `paper_data/stores/` (checked when preparing this artifact).
+
+### One run
+
+`experiments/run_benchmarks.sh` runs one run (all three benchmarks) against running servers:
+
+```bash
+bash serve/start_servers.sh
+```
+
+```bash
+bash experiments/run_benchmarks.sh baseline baseline_local_qwen38 baseline_local_qwen38_t0_fp0_mt8192 --planner-temperature 0 --planner-frequency-penalty 0 --max-tokens 8192
+```
+
+```bash
+bash experiments/run_benchmarks.sh plandb ir_reuse_local_qwen38 ir_reuse_local_qwen38_t0_fp0_mt8192_all-scheme1-bt-run1 --planner-temperature 0 --planner-frequency-penalty 0 --max-tokens 8192 --tree-store plandb/test/tree_reuse/ir_reuse_local_qwen38_t0_fp0_mt8192/store_scored.json --reuse-experiment all --reuse-run 1 --reuse-choice scheme1 --reuse-backtrack yes
+```
+
+The arguments are the code tree, the label, the results folder that `run.sh` will write (it names the job log and is checked at the end), and the options of `<tree>/test/benchmark_options.sh`. `run.sh` appends `_t0_fp0_mt8192` to the label and, for a reuse run, `_<experiment>[-<choice>][-bt]-run<n>`.
+
+### Plan stores
+
+```bash
+bash experiments/build_stores.sh
+```
+
+builds every kind of store from C0, in `plandb/test/tree_reuse/ir_reuse_local_qwen38_t0_fp0_mt8192/` (`run_all.sh` calls it after C0):
+
+| File | Content | Built by | Used by |
+|---|---|---|---|
+| `store.json` | merged abstraction trees: one tree per abstract-query fingerprint; identical steps merge into one node that lists the questions that took it; no concrete values | `tree_reuse/build_store.py` | Uniform, Uniform + BT |
+| `store_scored.json` | `store.json` plus per-node totals for each REL/FUNC label key: visits N, resolution R, final-answer correctness E (offline scorer) | `tree_reuse/score_store.py` | Scheme 1, Scheme 2 (+ BT) |
+| `comparison_set.json` | Q*: the questions whose C0 path passes a node with two or more children | `tree_reuse/score_store.py` | analysis |
+| `store_bindings.json` | the store with the REL/FUNC values of each step on its edge (part of the node id) | `tree_reuse/build_store.py --bindings` | none of the 14 runs (`--reuse-bindings yes`) |
+
+Correctness in the stores comes from the offline scorer (`test/run_stats/offline_score.py`), which needs no LLM. The tree walk never reads correctness; only the node scores of `store_scored.json` use it. `build_stores.sh --paper` copies the paper's stores instead.
+
+### Outputs of a run
+
+For run folder `<folder>` and benchmark `<b>` in code tree `<tree>` (`plandb` or `baseline`):
+
+- `<tree>/test/<b>/results/<folder>/output_<i>.json`: question `i`'s trajectory: query analysis, IR (abstract query, abstraction tree), every step's prompts and replies, the reuse record (`tree_reuse`: forced steps, choices, scores, backtracks), memory, final answer (`direct_output`), step count and time;
+- `<tree>/test/<b>/logs/<folder>/<i>.log`: question `i`'s log, including the time statistics;
+- `<tree>/agentflow_benchmarks_<folder>.log`: the job log of the whole run (the analysis reads the inference time from it).
+
+## Analyzing the results
+
+After all 14 runs are complete:
+
+```bash
+bash analysis/run_analysis.sh
+```
+
+The analysis needs no GPU and no server. It writes to `analysis/output/`:
+
+| Output | Content | In the paper |
+|---|---|---|
+| `accuracy.md` | accuracy per configuration and benchmark, mean over the runs | accuracy table |
+| `verdicts/<run>.json` | every question's verdict with the scorer's reasoning | – |
+| `tokens/*.csv` | input and output tokens of every agent call, per run and benchmark | – |
+| `tokens.md` | tokens per configuration, counted and with the JSON-whitespace estimate | cost figure (tokens) |
+| `llm_calls.md` | LLM calls of the steps, calls per step, steps per question | cost figure (LLM calls), steps per question |
+| `inference_time.md` | inference time, total and per question | cost figure (time) |
+| `cost.md` | the values of the cost figure with the change relative to Baseline | cost section |
+| `cost_totals.pdf`, `.png` | input tokens, output tokens, LLM calls, inference time per benchmark | cost figure |
+
+How each measure is computed:
+
+- **Accuracy**: a model-free scorer (`plandb/test/run_stats/offline_score.py`, applied by `verdicts.py`). A Game of 24 answer counts if its expression uses each of the four numbers once with `+ - * /` and parentheses and equals 24 exactly. An AIME or AMC answer counts if its final integer equals the reference. AgentFlow's LLM judge is not used, because it rejected valid Game of 24 expressions that differ from the reference expression.
+- **Tokens**: counted offline with the Qwen3.8-27B tokenizer and chat template over the saved prompts and replies of every agent call (query analysis, next step, executor, verifier, final answer); tool-internal calls are not counted (`count_tokens.py`). The IR runs save structured replies after parsing, which drops the JSON whitespace the model wrote. `output_layout_tokens.py` and `layout_extra_tokens.py` estimate it from the replies saved as written, and the figure adds the estimate to the output tokens.
+- **LLM calls**: the calls of the steps, i.e. the planner's next-step calls (a forced step makes none), the executor and the verifier (`count_llm_calls.py`, `calls_tables.py`). Query analysis and final answer add one call each to every question in every configuration and are left out.
+- **Inference time**: from the end of the query analysis to the saved final answer, per question, read from the job logs and checked against each question's log (`inference_time.py`). Four questions run at a time, so a question's time includes waiting for the servers.
+
+Each value of the figure is the total over a benchmark's questions, averaged over the runs of a configuration.
+
+Every script can also be run alone from `plandb/test/` with the repository folder as the first argument, for example `python run_stats/verdicts.py <repository folder> --out <folder>`; see each script's docstring.
+
+### The paper's numbers
+
+The paper's accuracy table (mean over runs; Baseline one run, every other configuration two runs):
+
+| Configuration | AIME24 (30) | AMC23 (40) | Game of 24 (300) | All (370) |
+|---|---|---|---|---|
+| Baseline | 80.0 | 100.0 | 98.0 | 96.8 |
+| Uniform | 80.0 | 97.5 | 97.7 | 96.2 |
+| Uniform + BT | 90.0 | 96.3 | 97.8 | 97.0 |
+| Scheme 1 | 78.3 | 98.8 | 98.7 | 97.0 |
+| Scheme 1 + BT | 85.0 | 93.8 | 99.3 | 97.6 |
+| Scheme 2 | 85.0 | 97.5 | 97.5 | 96.5 |
+| Scheme 2 + BT | 81.7 | 96.3 | 99.5 | 97.7 |
+
+Over all 370 questions, the paper reports that the six reuse configurations reduce the input tokens by 19.6% to 29.2%, the output tokens by 13.5% to 29.7% and the LLM calls by 7.6% to 19.7% relative to Baseline, while the inference time is 5.3% to 27.4% higher. Run-to-run variation is large on AIME24 and AMC23 (one question is 3.3 and 2.5 points), so a reproduction is expected to show the same trends, not the same digits. The two runs of Scheme 1 in the paper answered 362 and 356 questions correctly.
+
+`paper_data/tokens/` holds the token counts of the paper's runs, counted on the cluster with `count_tokens.py` (the IR CSV also has columns for earlier runs not reported in the paper). `run_analysis.sh --paper-runs` (see [Analyzing the paper's runs without a GPU](#analyzing-the-papers-runs-without-a-gpu)) counts the same tokens from the raw outputs in `paper_data/runs/` and reproduces these CSVs exactly, the accuracy table above and every percentage of the paper's cost section.
+
+## Checks that need no GPU
+
+Unit tests of the IR and the plan store (agents' environment):
+
+```bash
+cd plandb && PYTHONPATH=$PWD "$AGENTFLOW_VENV/bin/python" -m pytest -q tests
+```
+
+(126 passed, 2 skipped when preparing this artifact; replace `$AGENTFLOW_VENV` with the path from `config.sh`.)
+
+The stores of the paper can be inspected directly in `paper_data/stores/` (`store.json`: 36 trees, 97 nodes, 345 eligible questions; `comparison_set.json`: 312 questions).
+
+After the backtracking runs, `experiments/check_backtracking.sh` checks that the failures each run recorded while it ran equal the failures found offline with the same rules (`tree_reuse/triggers.py`); `run_all.sh` runs it at the end.
+
+## Differences from the paper's setup
+
+- **GPUs.** The default configuration matches the paper: two GPUs per server with tensor parallelism, four in total. If only two GPUs are available, one per server works but is slower: in a trial before the paper's runs, a step took about 3.7 minutes and 7 of 25 AIME questions reached the 720-second limit. Because of the time limit, slower serving can lower accuracy, and it changes the inference time, so results from such a setup are not comparable with the paper's cost figure.
+- **Job scheduler.** Each of the paper's runs was one Slurm job on a cluster node; here the runs execute one after another on the local machine (`run_all.sh`), with the same per-run steps.
+- **LLM judge.** AgentFlow's benchmark scripts end with an LLM judge, which ran on a hosted model. It is removed: the paper scores every answer with the offline scorer only. For the same reason, `build_store.py` takes each question's correctness (kept in the store for analysis only) from the offline scorer by default; `--scorer judge` reads a judge's `finalresults_direct_output.json` as before. Both give the same trees.
+- **Training framework.** AgentFlow's training code (trainer, server, verl integration) and its other benchmarks are not included. The root package `agentflow/__init__.py` of each tree is reduced to a path setting that gives the same module resolution as the original editable installs (see the file's docstring).
+- **JSON-whitespace estimate.** The layout shares are pooled over the IR runs in the analysis. The paper pooled them over 17 IR runs (including four runs not reported); with the 13 IR runs here the estimate of the paper's runs changes by less than 0.01%.
+
+## Troubleshooting
+
+- **A server does not start.** Read `logs/vllm_8000.log` or `logs/vllm_8001.log`, or attach to the session (`tmux attach -t plandb_vllm_agents`). Out-of-memory errors at start-up: lower `MAX_NUM_SEQS` or `MAX_MODEL_LEN`, or check that each server has two GPUs. Qwen3.8 is a hybrid model, and each running sequence holds one Mamba state block, which is why `MAX_NUM_SEQS` is 256 rather than vLLM's default of 1024.
+- **"No server serves ... on port ..."**: another process uses port 8000 or 8001, or the servers are not running (`bash serve/start_servers.sh`).
+- **A run stops with missing outputs.** Look at the question logs in `<tree>/test/<b>/logs/<folder>/`, then rerun `run_all.sh`; it continues where it stopped.
+- **The analysis stops with "expected 30/40/300 outputs" or a missing time.** A run is incomplete; finish it first. The inference-time check needs each question's time in exactly one job log, so do not copy job logs between runs.
+- **Weights in the wrong place.** Every script exports `HF_HOME` from `config.sh`; a manual `vllm serve` without it downloads the weights to `~/.cache/huggingface`.
+
+## License
+
+AgentFlow is released under the MIT license (`plandb/LICENSE`, `baseline/LICENSE`); the code in this repository builds on it.

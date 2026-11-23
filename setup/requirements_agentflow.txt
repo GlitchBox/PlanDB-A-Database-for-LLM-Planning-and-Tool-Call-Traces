@@ -1,0 +1,21 @@
+# Python packages of the agents' environment (Python 3.11), besides torch, transformers and vLLM, which
+# setup_agentflow_env.sh installs with pinned versions afterwards. The pins are those of AgentFlow's
+# agentflow/requirements.txt; packages used only by the training framework or by tools and engines the
+# experiments do not use are left out.
+openai==1.75.0
+google-genai
+diskcache==5.6.3
+pillow==11.1.0
+platformdirs==4.3.6
+python-dotenv==1.0.1
+sympy==1.13.1
+tenacity==9.0.0
+wikipedia==1.4.0
+pydantic
+requests
+beautifulsoup4
+numpy
+tqdm
+sentence-transformers
+pytest
+uv

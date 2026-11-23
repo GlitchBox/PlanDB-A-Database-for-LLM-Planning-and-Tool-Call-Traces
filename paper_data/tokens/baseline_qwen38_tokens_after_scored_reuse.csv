@@ -1,0 +1,190 @@
+benchmark,calls,tokens,statistic,baseline_local_qwen38_t0_fp0_mt8192
+all,method,,"tokenizer Qwen/Qwen3.8-27B, chat template, thinking off",
+all,questions,,count,370
+all,planner: query analysis,,calls,370
+all,planner: query analysis,input,total tokens,918204
+all,planner: query analysis,input,mean tokens per question,2481.632
+all,planner: query analysis,input,mean tokens per call,2481.632
+all,planner: query analysis,output,total tokens,617309
+all,planner: query analysis,output,mean tokens per question,1668.403
+all,planner: query analysis,output,mean tokens per call,1668.403
+all,planner: next step,,calls,583
+all,planner: next step,input,total tokens,2875802
+all,planner: next step,input,mean tokens per question,7772.438
+all,planner: next step,input,mean tokens per call,4932.765
+all,planner: next step,output,total tokens,522903
+all,planner: next step,output,mean tokens per question,1413.251
+all,planner: next step,output,mean tokens per call,896.918
+all,planner: final answer,,calls,370
+all,planner: final answer,input,total tokens,1113101
+all,planner: final answer,input,mean tokens per question,3008.381
+all,planner: final answer,input,mean tokens per call,3008.381
+all,planner: final answer,output,total tokens,162827
+all,planner: final answer,output,mean tokens per question,440.073
+all,planner: final answer,output,mean tokens per call,440.073
+all,verifier,,calls,583
+all,verifier,input,total tokens,3253182
+all,verifier,input,mean tokens per question,8792.384
+all,verifier,input,mean tokens per call,5580.072
+all,verifier,output,total tokens,569894
+all,verifier,output,mean tokens per question,1540.254
+all,verifier,output,mean tokens per call,977.520
+all,executor,,calls,531
+all,executor,input,total tokens,568399
+all,executor,input,mean tokens per question,1536.214
+all,executor,input,mean tokens per call,1070.431
+all,executor,output,total tokens,39739
+all,executor,output,mean tokens per question,107.403
+all,executor,output,mean tokens per call,74.838
+all,all calls,,calls,2437
+all,all calls,input,total tokens,8728688
+all,all calls,input,mean tokens per question,23591.049
+all,all calls,input,mean tokens per call,3581.735
+all,all calls,output,total tokens,1912672
+all,all calls,output,mean tokens per question,5169.384
+all,all calls,output,mean tokens per call,784.847
+all,replies rebuilt as JSON,,count,0
+all,replies cut off at the output limit,,count,67
+all,free-text replies (counted as written),,count,2370
+all,prompts missing (query analysis: no log),,count,0
+aime24,questions,,count,30
+aime24,planner: query analysis,,calls,30
+aime24,planner: query analysis,input,total tokens,75880
+aime24,planner: query analysis,input,mean tokens per question,2529.333
+aime24,planner: query analysis,input,mean tokens per call,2529.333
+aime24,planner: query analysis,output,total tokens,61905
+aime24,planner: query analysis,output,mean tokens per question,2063.500
+aime24,planner: query analysis,output,mean tokens per call,2063.500
+aime24,planner: next step,,calls,63
+aime24,planner: next step,input,total tokens,379799
+aime24,planner: next step,input,mean tokens per question,12659.967
+aime24,planner: next step,input,mean tokens per call,6028.556
+aime24,planner: next step,output,total tokens,65148
+aime24,planner: next step,output,mean tokens per question,2171.600
+aime24,planner: next step,output,mean tokens per call,1034.095
+aime24,planner: final answer,,calls,30
+aime24,planner: final answer,input,total tokens,128524
+aime24,planner: final answer,input,mean tokens per question,4284.133
+aime24,planner: final answer,input,mean tokens per call,4284.133
+aime24,planner: final answer,output,total tokens,38201
+aime24,planner: final answer,output,mean tokens per question,1273.367
+aime24,planner: final answer,output,mean tokens per call,1273.367
+aime24,verifier,,calls,63
+aime24,verifier,input,total tokens,434696
+aime24,verifier,input,mean tokens per question,14489.867
+aime24,verifier,input,mean tokens per call,6899.937
+aime24,verifier,output,total tokens,107911
+aime24,verifier,output,mean tokens per question,3597.033
+aime24,verifier,output,mean tokens per call,1712.873
+aime24,executor,,calls,45
+aime24,executor,input,total tokens,57942
+aime24,executor,input,mean tokens per question,1931.400
+aime24,executor,input,mean tokens per call,1287.600
+aime24,executor,output,total tokens,7104
+aime24,executor,output,mean tokens per question,236.800
+aime24,executor,output,mean tokens per call,157.867
+aime24,all calls,,calls,231
+aime24,all calls,input,total tokens,1076841
+aime24,all calls,input,mean tokens per question,35894.700
+aime24,all calls,input,mean tokens per call,4661.649
+aime24,all calls,output,total tokens,280269
+aime24,all calls,output,mean tokens per question,9342.300
+aime24,all calls,output,mean tokens per call,1213.286
+aime24,replies rebuilt as JSON,,count,0
+aime24,replies cut off at the output limit,,count,0
+aime24,free-text replies (counted as written),,count,231
+aime24,prompts missing (query analysis: no log),,count,0
+amc23,questions,,count,40
+amc23,planner: query analysis,,calls,40
+amc23,planner: query analysis,input,total tokens,99310
+amc23,planner: query analysis,input,mean tokens per question,2482.750
+amc23,planner: query analysis,input,mean tokens per call,2482.750
+amc23,planner: query analysis,output,total tokens,31078
+amc23,planner: query analysis,output,mean tokens per question,776.950
+amc23,planner: query analysis,output,mean tokens per call,776.950
+amc23,planner: next step,,calls,66
+amc23,planner: next step,input,total tokens,277094
+amc23,planner: next step,input,mean tokens per question,6927.350
+amc23,planner: next step,input,mean tokens per call,4198.394
+amc23,planner: next step,output,total tokens,40157
+amc23,planner: next step,output,mean tokens per question,1003.925
+amc23,planner: next step,output,mean tokens per call,608.439
+amc23,planner: final answer,,calls,40
+amc23,planner: final answer,input,total tokens,100876
+amc23,planner: final answer,input,mean tokens per question,2521.900
+amc23,planner: final answer,input,mean tokens per call,2521.900
+amc23,planner: final answer,output,total tokens,23579
+amc23,planner: final answer,output,mean tokens per question,589.475
+amc23,planner: final answer,output,mean tokens per call,589.475
+amc23,verifier,,calls,66
+amc23,verifier,input,total tokens,333918
+amc23,verifier,input,mean tokens per question,8347.950
+amc23,verifier,input,mean tokens per call,5059.364
+amc23,verifier,output,total tokens,55492
+amc23,verifier,output,mean tokens per question,1387.300
+amc23,verifier,output,mean tokens per call,840.788
+amc23,executor,,calls,51
+amc23,executor,input,total tokens,56713
+amc23,executor,input,mean tokens per question,1417.825
+amc23,executor,input,mean tokens per call,1112.020
+amc23,executor,output,total tokens,5937
+amc23,executor,output,mean tokens per question,148.425
+amc23,executor,output,mean tokens per call,116.412
+amc23,all calls,,calls,263
+amc23,all calls,input,total tokens,867911
+amc23,all calls,input,mean tokens per question,21697.775
+amc23,all calls,input,mean tokens per call,3300.042
+amc23,all calls,output,total tokens,156243
+amc23,all calls,output,mean tokens per question,3906.075
+amc23,all calls,output,mean tokens per call,594.080
+amc23,replies rebuilt as JSON,,count,0
+amc23,replies cut off at the output limit,,count,0
+amc23,free-text replies (counted as written),,count,263
+amc23,prompts missing (query analysis: no log),,count,0
+gameof24,questions,,count,300
+gameof24,planner: query analysis,,calls,300
+gameof24,planner: query analysis,input,total tokens,743014
+gameof24,planner: query analysis,input,mean tokens per question,2476.713
+gameof24,planner: query analysis,input,mean tokens per call,2476.713
+gameof24,planner: query analysis,output,total tokens,524326
+gameof24,planner: query analysis,output,mean tokens per question,1747.753
+gameof24,planner: query analysis,output,mean tokens per call,1747.753
+gameof24,planner: next step,,calls,454
+gameof24,planner: next step,input,total tokens,2218909
+gameof24,planner: next step,input,mean tokens per question,7396.363
+gameof24,planner: next step,input,mean tokens per call,4887.465
+gameof24,planner: next step,output,total tokens,417598
+gameof24,planner: next step,output,mean tokens per question,1391.993
+gameof24,planner: next step,output,mean tokens per call,919.819
+gameof24,planner: final answer,,calls,300
+gameof24,planner: final answer,input,total tokens,883701
+gameof24,planner: final answer,input,mean tokens per question,2945.670
+gameof24,planner: final answer,input,mean tokens per call,2945.670
+gameof24,planner: final answer,output,total tokens,101047
+gameof24,planner: final answer,output,mean tokens per question,336.823
+gameof24,planner: final answer,output,mean tokens per call,336.823
+gameof24,verifier,,calls,454
+gameof24,verifier,input,total tokens,2484568
+gameof24,verifier,input,mean tokens per question,8281.893
+gameof24,verifier,input,mean tokens per call,5472.617
+gameof24,verifier,output,total tokens,406491
+gameof24,verifier,output,mean tokens per question,1354.970
+gameof24,verifier,output,mean tokens per call,895.355
+gameof24,executor,,calls,435
+gameof24,executor,input,total tokens,453744
+gameof24,executor,input,mean tokens per question,1512.480
+gameof24,executor,input,mean tokens per call,1043.090
+gameof24,executor,output,total tokens,26698
+gameof24,executor,output,mean tokens per question,88.993
+gameof24,executor,output,mean tokens per call,61.375
+gameof24,all calls,,calls,1943
+gameof24,all calls,input,total tokens,6783936
+gameof24,all calls,input,mean tokens per question,22613.120
+gameof24,all calls,input,mean tokens per call,3491.475
+gameof24,all calls,output,total tokens,1476160
+gameof24,all calls,output,mean tokens per question,4920.533
+gameof24,all calls,output,mean tokens per call,759.732
+gameof24,replies rebuilt as JSON,,count,0
+gameof24,replies cut off at the output limit,,count,67
+gameof24,free-text replies (counted as written),,count,1876
+gameof24,prompts missing (query analysis: no log),,count,0
