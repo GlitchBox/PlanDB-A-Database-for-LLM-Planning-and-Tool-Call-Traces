@@ -101,6 +101,6 @@ for MODEL_SPEC in "${MODELS[@]}"; do
         parallel -j $THREADS run_task ::: "${indices[@]}"
     fi
 
-    # Scores: AgentFlow's LLM judge (calculate_score_unified.py) is not used. The answers are scored
-    # offline, without an LLM, by plandb/test/run_stats/offline_score.py and verdicts.py (see README.md).
+    # Scores: the answers are scored offline, without an LLM, by plandb/test/run_stats/offline_score.py
+    # and verdicts.py (see README.md).
 done

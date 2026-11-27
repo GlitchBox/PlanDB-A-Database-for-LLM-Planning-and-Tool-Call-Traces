@@ -1,15 +1,12 @@
 """Build the merged store of abstraction trees for the tree reuse experiment from the baseline run.
 
-Every question of the scored baseline run (C0) with a valid abstract query and at least one tree node
+Every question of the baseline run (C0) with a valid abstract query and at least one tree node
 contributes its path; paths with the same fingerprint are merged into one tree, identical steps
 becoming one node that lists the questions that took it (agentflow.models.ir.reuse.build_store).
 Tools are kept under the names the run recorded; steps whose tool was not recognised are skipped.
 The store keeps no concrete values. Whether each question was answered correctly is kept for the
-analysis; reuse never looks at it. It comes from the offline scorer (run_stats/offline_score.py, the
-default, which needs no LLM) or, with --scorer judge, from the LLM judge's
-finalresults_direct_output.json (SCORE=1). A question is eligible only if it was scored; the offline
-scorer scores every output, so both give the same eligible questions whenever the judge scored every
-output.
+analysis; reuse never looks at it. It comes from the offline scorer (run_stats/offline_score.py),
+which needs no LLM and scores every output.
 
 With --bindings, each edge also keeps the REL/FUNC values of the operations the step covered, as part
 of the node id, and operations are numbered in store numbering (ties broken by those values).
@@ -21,7 +18,7 @@ first step (with --bindings, only steps whose values match the question's; tools
 not checked).
 
 Run from test/ after the baseline (C0) has finished:
-    python tree_reuse/build_store.py --label <baseline results label> [--bindings] [--scorer offline|judge]
+    python tree_reuse/build_store.py --label <baseline results label> [--bindings]
 """
 
 import argparse
@@ -44,18 +41,11 @@ def offline_scorers():
     return SCORERS
 
 
-def baseline_outputs(task: str, result_dir: str, scorer: str = "offline"):
-    """(task, index, output JSON or None, correct or None) for every question of the benchmark."""
+def baseline_outputs(task: str, result_dir: str):
+    """(task, index, output JSON or None, offline correctness or None) for every question of the benchmark."""
     with open(os.path.join(TEST_DIR, task, "data", "data.json")) as f:
         questions = len(json.load(f))
-    if scorer == "judge":
-        scores_path = os.path.join(result_dir, "finalresults_direct_output.json")
-        if not os.path.isfile(scores_path):
-            sys.exit(f"{scores_path} is missing: score the baseline run first (SCORE=1), or use --scorer offline.")
-        with open(scores_path) as f:
-            scores = json.load(f)
-    else:
-        score_offline = offline_scorers()[task]
+    score_offline = offline_scorers()[task]
     for index in range(questions):
         path = os.path.join(result_dir, f"output_{index}.json")
         if not os.path.isfile(path):
@@ -63,11 +53,7 @@ def baseline_outputs(task: str, result_dir: str, scorer: str = "offline"):
             continue
         with open(path) as f:
             output = json.load(f)
-        if scorer == "judge":
-            score = scores.get(str(output.get("pid", index)))
-            yield task, index, output, (bool(score["true_false"]) if score is not None else None)
-        else:
-            yield task, index, output, bool(score_offline(output)["correct"])
+        yield task, index, output, bool(score_offline(output)["correct"])
 
 
 def main() -> None:
@@ -76,9 +62,6 @@ def main() -> None:
                         help="Label of the baseline run: its results are in <task>/results/<label>.")
     parser.add_argument("--bindings", action="store_true",
                         help="Keep the REL/FUNC values of each step on its edge (part of the node id).")
-    parser.add_argument("--scorer", choices=["offline", "judge"], default="offline",
-                        help="Where each question's correctness comes from: the offline scorer (default) or the "
-                             "LLM judge's finalresults_direct_output.json (needs SCORE=1 during the baseline run).")
     parser.add_argument("--out", default=None,
                         help="Store file (default: tree_reuse/<label>/store.json, or store_bindings.json with --bindings).")
     args = parser.parse_args()
@@ -88,9 +71,9 @@ def main() -> None:
         sys.exit(f"{out} already exists; remove it or choose another --out.")
 
     outputs = [entry for task in TASKS
-               for entry in baseline_outputs(task, os.path.join(TEST_DIR, task, "results", args.label), args.scorer)]
+               for entry in baseline_outputs(task, os.path.join(TEST_DIR, task, "results", args.label))]
     store = build_store(args.label, outputs, bindings=args.bindings)
-    print(f"Store {'with' if args.bindings else 'without'} bindings; correctness from the {args.scorer} scorer")
+    print(f"Store {'with' if args.bindings else 'without'} bindings; correctness from the offline scorer")
 
     for task in TASKS:
         entries = [q for q in store["questions"].values() if q["task"] == task]

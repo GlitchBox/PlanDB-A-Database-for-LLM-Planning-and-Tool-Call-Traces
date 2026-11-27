@@ -1,5 +1,6 @@
 {
  "baseline_label": "ir_reuse_local_qwen38_t0_fp0_mt8192",
+ "bindings": false,
  "questions": {
   "aime24/0": {
    "task": "aime24",
@@ -12,7 +13,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "aime24/1": {
    "task": "aime24",
@@ -25,7 +30,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "aime24/2": {
    "task": "aime24",
@@ -38,7 +47,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   }
   },
   "aime24/3": {
    "task": "aime24",
@@ -51,7 +64,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "aime24/4": {
    "task": "aime24",
@@ -64,7 +81,11 @@
    "path_length": 2,
    "path_end": "tree frozen at step 3",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   }
   },
   "aime24/5": {
    "task": "aime24",
@@ -77,7 +98,11 @@
    "path_length": 4,
    "path_end": "tree frozen at step 5",
    "skipped_steps": [],
-   "others_sharing": 1
+   "others_sharing": 1,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "aime24/6": {
    "task": "aime24",
@@ -90,7 +115,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "aime24/7": {
    "task": "aime24",
@@ -103,7 +132,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 1
+   "others_sharing": 1,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "aime24/8": {
    "task": "aime24",
@@ -116,7 +149,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "aime24/9": {
    "task": "aime24",
@@ -129,7 +166,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 1
+   "others_sharing": 1,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "aime24/10": {
    "task": "aime24",
@@ -142,7 +183,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 1
+   "others_sharing": 1,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "aime24/11": {
    "task": "aime24",
@@ -155,7 +200,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 1
+   "others_sharing": 1,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "aime24/12": {
    "task": "aime24",
@@ -168,7 +217,11 @@
    "path_length": 4,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   }
   },
   "aime24/13": {
    "task": "aime24",
@@ -181,7 +234,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   }
   },
   "aime24/14": {
    "task": "aime24",
@@ -194,7 +251,11 @@
    "path_length": 3,
    "path_end": "tree frozen at step 4",
    "skipped_steps": [],
-   "others_sharing": 3
+   "others_sharing": 3,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "aime24/15": {
    "task": "aime24",
@@ -207,7 +268,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   }
   },
   "aime24/16": {
    "task": "aime24",
@@ -220,7 +285,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "aime24/17": {
    "task": "aime24",
@@ -233,7 +302,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   }
   },
   "aime24/18": {
    "task": "aime24",
@@ -246,7 +319,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   }
   },
   "aime24/19": {
    "task": "aime24",
@@ -259,7 +336,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 1
+   "others_sharing": 1,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "aime24/20": {
    "task": "aime24",
@@ -272,7 +353,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 1
+   "others_sharing": 1,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "aime24/21": {
    "task": "aime24",
@@ -285,7 +370,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   }
   },
   "aime24/22": {
    "task": "aime24",
@@ -298,7 +387,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   }
   },
   "aime24/23": {
    "task": "aime24",
@@ -311,7 +404,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   }
   },
   "aime24/24": {
    "task": "aime24",
@@ -324,7 +421,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   }
   },
   "aime24/25": {
    "task": "aime24",
@@ -337,7 +438,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 3
+   "others_sharing": 3,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "aime24/26": {
    "task": "aime24",
@@ -350,7 +455,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   }
   },
   "aime24/27": {
    "task": "aime24",
@@ -363,7 +472,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   }
   },
   "aime24/28": {
    "task": "aime24",
@@ -376,7 +489,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 1
+   "others_sharing": 1,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "aime24/29": {
    "task": "aime24",
@@ -389,7 +506,11 @@
    "path_length": 1,
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   }
   },
   "amc23/0": {
    "task": "amc23",
@@ -402,7 +523,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 3
+   "others_sharing": 3,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "amc23/1": {
    "task": "amc23",
@@ -415,7 +540,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "amc23/2": {
    "task": "amc23",
@@ -428,7 +557,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "amc23/3": {
    "task": "amc23",
@@ -441,7 +574,11 @@
    "path_length": 4,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 2
+   "others_sharing": 2,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "amc23/4": {
    "task": "amc23",
@@ -454,7 +591,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   }
   },
   "amc23/5": {
    "task": "amc23",
@@ -467,7 +608,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 4
+   "others_sharing": 4,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "amc23/6": {
    "task": "amc23",
@@ -480,7 +625,11 @@
    "path_length": 3,
    "path_end": "tree frozen at step 4",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   }
   },
   "amc23/7": {
    "task": "amc23",
@@ -493,7 +642,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 1
+   "others_sharing": 1,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "amc23/8": {
    "task": "amc23",
@@ -506,7 +659,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "amc23/9": {
    "task": "amc23",
@@ -519,7 +676,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   }
   },
   "amc23/10": {
    "task": "amc23",
@@ -532,7 +693,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   }
   },
   "amc23/11": {
    "task": "amc23",
@@ -545,7 +710,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   }
   },
   "amc23/12": {
    "task": "amc23",
@@ -558,7 +727,11 @@
    "path_length": 0,
    "path_end": "tree frozen at step 1",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "amc23/13": {
    "task": "amc23",
@@ -571,7 +744,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 1
+   "others_sharing": 1,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "amc23/14": {
    "task": "amc23",
@@ -584,7 +761,11 @@
    "path_length": 0,
    "path_end": "tree frozen at step 1",
    "skipped_steps": [],
-   "others_sharing": 4
+   "others_sharing": 4,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "amc23/15": {
    "task": "amc23",
@@ -597,7 +778,11 @@
    "path_length": 1,
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
-   "others_sharing": 4
+   "others_sharing": 4,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "amc23/16": {
    "task": "amc23",
@@ -610,7 +795,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "amc23/17": {
    "task": "amc23",
@@ -623,7 +812,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "amc23/18": {
    "task": "amc23",
@@ -636,7 +829,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   }
   },
   "amc23/19": {
    "task": "amc23",
@@ -649,7 +846,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "amc23/20": {
    "task": "amc23",
@@ -662,7 +863,11 @@
    "path_length": 7,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 2
+   "others_sharing": 2,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "amc23/21": {
    "task": "amc23",
@@ -675,7 +880,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 1
+   "others_sharing": 1,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "amc23/22": {
    "task": "amc23",
@@ -688,7 +897,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   }
   },
   "amc23/23": {
    "task": "amc23",
@@ -701,7 +914,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "amc23/24": {
    "task": "amc23",
@@ -714,7 +931,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 1
+   "others_sharing": 1,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "amc23/25": {
    "task": "amc23",
@@ -727,7 +948,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 1
+   "others_sharing": 1,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "amc23/26": {
    "task": "amc23",
@@ -740,7 +965,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   }
   },
   "amc23/27": {
    "task": "amc23",
@@ -753,7 +982,11 @@
    "path_length": 0,
    "path_end": "tree frozen at step 1",
    "skipped_steps": [],
-   "others_sharing": 2
+   "others_sharing": 2,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "amc23/28": {
    "task": "amc23",
@@ -766,7 +999,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   }
   },
   "amc23/29": {
    "task": "amc23",
@@ -779,7 +1016,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "amc23/30": {
    "task": "amc23",
@@ -792,7 +1033,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 3
+   "others_sharing": 3,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "amc23/31": {
    "task": "amc23",
@@ -805,7 +1050,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "amc23/32": {
    "task": "amc23",
@@ -818,7 +1067,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "amc23/33": {
    "task": "amc23",
@@ -831,7 +1084,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   }
   },
   "amc23/34": {
    "task": "amc23",
@@ -844,7 +1101,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   }
   },
   "amc23/35": {
    "task": "amc23",
@@ -857,7 +1118,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 1
+   "others_sharing": 1,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "amc23/36": {
    "task": "amc23",
@@ -870,7 +1135,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 4
+   "others_sharing": 4,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "amc23/37": {
    "task": "amc23",
@@ -883,7 +1152,11 @@
    "path_length": 4,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 4
+   "others_sharing": 4,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "amc23/38": {
    "task": "amc23",
@@ -896,7 +1169,11 @@
    "path_length": 0,
    "path_end": "tree frozen at step 1",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "amc23/39": {
    "task": "amc23",
@@ -909,7 +1186,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 4
+   "others_sharing": 4,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/0": {
    "task": "gameof24",
@@ -922,7 +1203,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/1": {
    "task": "gameof24",
@@ -935,7 +1220,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/2": {
    "task": "gameof24",
@@ -948,7 +1237,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/3": {
    "task": "gameof24",
@@ -961,7 +1254,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/4": {
    "task": "gameof24",
@@ -974,7 +1271,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/5": {
    "task": "gameof24",
@@ -987,7 +1288,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/6": {
    "task": "gameof24",
@@ -1000,7 +1305,11 @@
    "path_length": 2,
    "path_end": "tree frozen at step 3",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/7": {
    "task": "gameof24",
@@ -1013,7 +1322,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/8": {
    "task": "gameof24",
@@ -1026,7 +1339,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/9": {
    "task": "gameof24",
@@ -1039,20 +1356,28 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/10": {
    "task": "gameof24",
    "index": 10,
    "pid": "10",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/11": {
    "task": "gameof24",
@@ -1065,7 +1390,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/12": {
    "task": "gameof24",
@@ -1078,7 +1407,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/13": {
    "task": "gameof24",
@@ -1091,7 +1424,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/14": {
    "task": "gameof24",
@@ -1104,7 +1441,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/15": {
    "task": "gameof24",
@@ -1117,20 +1458,28 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/16": {
    "task": "gameof24",
    "index": 16,
    "pid": "16",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/17": {
    "task": "gameof24",
@@ -1143,7 +1492,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/18": {
    "task": "gameof24",
@@ -1156,7 +1509,11 @@
    "path_length": 2,
    "path_end": "tree frozen at step 3",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/19": {
    "task": "gameof24",
@@ -1169,7 +1526,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/20": {
    "task": "gameof24",
@@ -1182,7 +1543,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/21": {
    "task": "gameof24",
@@ -1195,7 +1560,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/22": {
    "task": "gameof24",
@@ -1208,7 +1577,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/23": {
    "task": "gameof24",
@@ -1221,20 +1594,28 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/24": {
    "task": "gameof24",
    "index": 24,
    "pid": "24",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/25": {
    "task": "gameof24",
@@ -1247,7 +1628,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/26": {
    "task": "gameof24",
@@ -1260,20 +1645,28 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/27": {
    "task": "gameof24",
    "index": 27,
    "pid": "27",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/28": {
    "task": "gameof24",
@@ -1286,7 +1679,11 @@
    "path_length": 3,
    "path_end": "tree frozen at step 4",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/29": {
    "task": "gameof24",
@@ -1299,7 +1696,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/30": {
    "task": "gameof24",
@@ -1312,7 +1713,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/31": {
    "task": "gameof24",
@@ -1325,7 +1730,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/32": {
    "task": "gameof24",
@@ -1338,7 +1747,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/33": {
    "task": "gameof24",
@@ -1351,7 +1764,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/34": {
    "task": "gameof24",
@@ -1364,7 +1781,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/35": {
    "task": "gameof24",
@@ -1377,7 +1798,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/36": {
    "task": "gameof24",
@@ -1390,7 +1815,11 @@
    "path_length": 6,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/37": {
    "task": "gameof24",
@@ -1403,7 +1832,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/38": {
    "task": "gameof24",
@@ -1416,7 +1849,11 @@
    "path_length": 1,
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/39": {
    "task": "gameof24",
@@ -1429,7 +1866,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "gameof24/40": {
    "task": "gameof24",
@@ -1442,7 +1883,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/41": {
    "task": "gameof24",
@@ -1455,20 +1900,28 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/42": {
    "task": "gameof24",
    "index": 42,
    "pid": "42",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/43": {
    "task": "gameof24",
@@ -1481,7 +1934,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/44": {
    "task": "gameof24",
@@ -1494,20 +1951,28 @@
    "path_length": 4,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/45": {
    "task": "gameof24",
    "index": 45,
    "pid": "45",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/46": {
    "task": "gameof24",
@@ -1520,7 +1985,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/47": {
    "task": "gameof24",
@@ -1533,7 +2002,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/48": {
    "task": "gameof24",
@@ -1546,7 +2019,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/49": {
    "task": "gameof24",
@@ -1559,7 +2036,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/50": {
    "task": "gameof24",
@@ -1572,7 +2053,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/51": {
    "task": "gameof24",
@@ -1585,7 +2070,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/52": {
    "task": "gameof24",
@@ -1598,7 +2087,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/53": {
    "task": "gameof24",
@@ -1611,7 +2104,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/54": {
    "task": "gameof24",
@@ -1624,7 +2121,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/55": {
    "task": "gameof24",
@@ -1637,20 +2138,28 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/56": {
    "task": "gameof24",
    "index": 56,
    "pid": "56",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/57": {
    "task": "gameof24",
@@ -1663,7 +2172,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/58": {
    "task": "gameof24",
@@ -1676,7 +2189,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/59": {
    "task": "gameof24",
@@ -1689,7 +2206,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/60": {
    "task": "gameof24",
@@ -1702,7 +2223,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/61": {
    "task": "gameof24",
@@ -1715,7 +2240,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/62": {
    "task": "gameof24",
@@ -1728,7 +2257,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/63": {
    "task": "gameof24",
@@ -1741,7 +2274,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/64": {
    "task": "gameof24",
@@ -1754,7 +2291,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/65": {
    "task": "gameof24",
@@ -1767,7 +2308,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/66": {
    "task": "gameof24",
@@ -1780,7 +2325,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/67": {
    "task": "gameof24",
@@ -1793,7 +2342,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/68": {
    "task": "gameof24",
@@ -1806,7 +2359,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/69": {
    "task": "gameof24",
@@ -1819,7 +2376,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/70": {
    "task": "gameof24",
@@ -1832,7 +2393,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/71": {
    "task": "gameof24",
@@ -1845,7 +2410,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/72": {
    "task": "gameof24",
@@ -1858,7 +2427,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/73": {
    "task": "gameof24",
@@ -1871,20 +2444,28 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/74": {
    "task": "gameof24",
    "index": 74,
    "pid": "74",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/75": {
    "task": "gameof24",
@@ -1897,7 +2478,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/76": {
    "task": "gameof24",
@@ -1910,7 +2495,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/77": {
    "task": "gameof24",
@@ -1923,7 +2512,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/78": {
    "task": "gameof24",
@@ -1936,7 +2529,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/79": {
    "task": "gameof24",
@@ -1949,7 +2546,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/80": {
    "task": "gameof24",
@@ -1962,7 +2563,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/81": {
    "task": "gameof24",
@@ -1975,7 +2580,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/82": {
    "task": "gameof24",
@@ -1988,7 +2597,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/83": {
    "task": "gameof24",
@@ -2001,7 +2614,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/84": {
    "task": "gameof24",
@@ -2014,7 +2631,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/85": {
    "task": "gameof24",
@@ -2027,7 +2648,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/86": {
    "task": "gameof24",
@@ -2040,7 +2665,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/87": {
    "task": "gameof24",
@@ -2053,7 +2682,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/88": {
    "task": "gameof24",
@@ -2066,7 +2699,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/89": {
    "task": "gameof24",
@@ -2079,7 +2716,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/90": {
    "task": "gameof24",
@@ -2092,7 +2733,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/91": {
    "task": "gameof24",
@@ -2105,7 +2750,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/92": {
    "task": "gameof24",
@@ -2118,7 +2767,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/93": {
    "task": "gameof24",
@@ -2131,7 +2784,11 @@
    "path_length": 4,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/94": {
    "task": "gameof24",
@@ -2144,7 +2801,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "gameof24/95": {
    "task": "gameof24",
@@ -2157,7 +2818,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/96": {
    "task": "gameof24",
@@ -2170,7 +2835,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "gameof24/97": {
    "task": "gameof24",
@@ -2183,7 +2852,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/98": {
    "task": "gameof24",
@@ -2196,20 +2869,28 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/99": {
    "task": "gameof24",
    "index": 99,
    "pid": "99",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
    "path_length": 1,
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/100": {
    "task": "gameof24",
@@ -2222,7 +2903,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "gameof24/101": {
    "task": "gameof24",
@@ -2235,7 +2920,11 @@
    "path_length": 1,
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/102": {
    "task": "gameof24",
@@ -2248,7 +2937,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/103": {
    "task": "gameof24",
@@ -2261,7 +2954,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/104": {
    "task": "gameof24",
@@ -2274,7 +2971,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "gameof24/105": {
    "task": "gameof24",
@@ -2287,7 +2988,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "gameof24/106": {
    "task": "gameof24",
@@ -2300,7 +3005,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/107": {
    "task": "gameof24",
@@ -2313,7 +3022,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/108": {
    "task": "gameof24",
@@ -2326,7 +3039,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/109": {
    "task": "gameof24",
@@ -2339,46 +3056,62 @@
    "path_length": 1,
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/110": {
    "task": "gameof24",
    "index": 110,
    "pid": "110",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/111": {
    "task": "gameof24",
    "index": 111,
    "pid": "111",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/112": {
    "task": "gameof24",
    "index": 112,
    "pid": "112",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/113": {
    "task": "gameof24",
@@ -2391,7 +3124,11 @@
    "path_length": 1,
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/114": {
    "task": "gameof24",
@@ -2404,7 +3141,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/115": {
    "task": "gameof24",
@@ -2417,7 +3158,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/116": {
    "task": "gameof24",
@@ -2430,20 +3175,28 @@
    "path_length": 3,
    "path_end": "tree frozen at step 4",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/117": {
    "task": "gameof24",
    "index": 117,
    "pid": "117",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/118": {
    "task": "gameof24",
@@ -2456,7 +3209,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/119": {
    "task": "gameof24",
@@ -2469,7 +3226,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/120": {
    "task": "gameof24",
@@ -2482,7 +3243,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/121": {
    "task": "gameof24",
@@ -2495,20 +3260,28 @@
    "path_length": 1,
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/122": {
    "task": "gameof24",
    "index": 122,
    "pid": "122",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/123": {
    "task": "gameof24",
@@ -2521,20 +3294,28 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/124": {
    "task": "gameof24",
    "index": 124,
    "pid": "124",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/125": {
    "task": "gameof24",
@@ -2547,7 +3328,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "gameof24/126": {
    "task": "gameof24",
@@ -2560,7 +3345,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/127": {
    "task": "gameof24",
@@ -2573,7 +3362,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 2
+   "others_sharing": 2,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/128": {
    "task": "gameof24",
@@ -2586,7 +3379,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/129": {
    "task": "gameof24",
@@ -2599,7 +3396,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/130": {
    "task": "gameof24",
@@ -2612,7 +3413,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/131": {
    "task": "gameof24",
@@ -2625,7 +3430,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/132": {
    "task": "gameof24",
@@ -2638,7 +3447,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/133": {
    "task": "gameof24",
@@ -2651,7 +3464,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/134": {
    "task": "gameof24",
@@ -2664,7 +3481,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/135": {
    "task": "gameof24",
@@ -2677,7 +3498,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/136": {
    "task": "gameof24",
@@ -2690,7 +3515,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/137": {
    "task": "gameof24",
@@ -2703,7 +3532,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/138": {
    "task": "gameof24",
@@ -2716,7 +3549,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/139": {
    "task": "gameof24",
@@ -2729,7 +3566,11 @@
    "path_length": 4,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/140": {
    "task": "gameof24",
@@ -2742,7 +3583,11 @@
    "path_length": 1,
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/141": {
    "task": "gameof24",
@@ -2755,7 +3600,11 @@
    "path_length": 2,
    "path_end": "tree frozen at step 3",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/142": {
    "task": "gameof24",
@@ -2768,7 +3617,11 @@
    "path_length": 1,
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/143": {
    "task": "gameof24",
@@ -2781,7 +3634,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/144": {
    "task": "gameof24",
@@ -2794,7 +3651,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/145": {
    "task": "gameof24",
@@ -2807,7 +3668,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/146": {
    "task": "gameof24",
@@ -2820,7 +3685,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/147": {
    "task": "gameof24",
@@ -2833,7 +3702,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/148": {
    "task": "gameof24",
@@ -2846,7 +3719,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/149": {
    "task": "gameof24",
@@ -2859,20 +3736,28 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/150": {
    "task": "gameof24",
    "index": 150,
    "pid": "150",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/151": {
    "task": "gameof24",
@@ -2885,7 +3770,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/152": {
    "task": "gameof24",
@@ -2898,7 +3787,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/153": {
    "task": "gameof24",
@@ -2911,7 +3804,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/154": {
    "task": "gameof24",
@@ -2924,7 +3821,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/155": {
    "task": "gameof24",
@@ -2937,7 +3838,11 @@
    "path_length": 1,
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/156": {
    "task": "gameof24",
@@ -2950,7 +3855,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/157": {
    "task": "gameof24",
@@ -2963,7 +3872,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/158": {
    "task": "gameof24",
@@ -2976,7 +3889,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/159": {
    "task": "gameof24",
@@ -2989,7 +3906,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/160": {
    "task": "gameof24",
@@ -3002,7 +3923,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/161": {
    "task": "gameof24",
@@ -3015,7 +3940,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/162": {
    "task": "gameof24",
@@ -3028,7 +3957,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/163": {
    "task": "gameof24",
@@ -3041,7 +3974,11 @@
    "path_length": 1,
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/164": {
    "task": "gameof24",
@@ -3054,20 +3991,28 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/165": {
    "task": "gameof24",
    "index": 165,
    "pid": "165",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
    "path_length": 1,
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/166": {
    "task": "gameof24",
@@ -3080,7 +4025,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/167": {
    "task": "gameof24",
@@ -3093,7 +4042,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/168": {
    "task": "gameof24",
@@ -3106,7 +4059,11 @@
    "path_length": 4,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/169": {
    "task": "gameof24",
@@ -3119,7 +4076,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/170": {
    "task": "gameof24",
@@ -3132,7 +4093,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/171": {
    "task": "gameof24",
@@ -3145,7 +4110,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/172": {
    "task": "gameof24",
@@ -3158,7 +4127,11 @@
    "path_length": 1,
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/173": {
    "task": "gameof24",
@@ -3171,7 +4144,11 @@
    "path_length": 1,
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/174": {
    "task": "gameof24",
@@ -3184,7 +4161,11 @@
    "path_length": 1,
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/175": {
    "task": "gameof24",
@@ -3197,20 +4178,28 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/176": {
    "task": "gameof24",
    "index": 176,
    "pid": "176",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/177": {
    "task": "gameof24",
@@ -3223,20 +4212,28 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/178": {
    "task": "gameof24",
    "index": 178,
    "pid": "178",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/179": {
    "task": "gameof24",
@@ -3249,20 +4246,28 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/180": {
    "task": "gameof24",
    "index": 180,
    "pid": "180",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/181": {
    "task": "gameof24",
@@ -3275,7 +4280,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/182": {
    "task": "gameof24",
@@ -3288,7 +4297,11 @@
    "path_length": 1,
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/183": {
    "task": "gameof24",
@@ -3301,7 +4314,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/184": {
    "task": "gameof24",
@@ -3314,7 +4331,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/185": {
    "task": "gameof24",
@@ -3327,7 +4348,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/186": {
    "task": "gameof24",
@@ -3340,7 +4365,11 @@
    "path_length": 1,
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/187": {
    "task": "gameof24",
@@ -3353,7 +4382,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/188": {
    "task": "gameof24",
@@ -3366,7 +4399,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/189": {
    "task": "gameof24",
@@ -3379,7 +4416,11 @@
    "path_length": 1,
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/190": {
    "task": "gameof24",
@@ -3392,7 +4433,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/191": {
    "task": "gameof24",
@@ -3405,7 +4450,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/192": {
    "task": "gameof24",
@@ -3418,7 +4467,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/193": {
    "task": "gameof24",
@@ -3431,7 +4484,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/194": {
    "task": "gameof24",
@@ -3444,7 +4501,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/195": {
    "task": "gameof24",
@@ -3457,20 +4518,28 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/196": {
    "task": "gameof24",
    "index": 196,
    "pid": "196",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/197": {
    "task": "gameof24",
@@ -3483,7 +4552,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/198": {
    "task": "gameof24",
@@ -3496,7 +4569,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/199": {
    "task": "gameof24",
@@ -3509,20 +4586,28 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/200": {
    "task": "gameof24",
    "index": 200,
    "pid": "200",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
    "path_length": 3,
    "path_end": "tree frozen at step 4",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/201": {
    "task": "gameof24",
@@ -3535,7 +4620,11 @@
    "path_length": 1,
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/202": {
    "task": "gameof24",
@@ -3548,7 +4637,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/203": {
    "task": "gameof24",
@@ -3561,7 +4654,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/204": {
    "task": "gameof24",
@@ -3574,7 +4671,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/205": {
    "task": "gameof24",
@@ -3587,7 +4688,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/206": {
    "task": "gameof24",
@@ -3600,7 +4705,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/207": {
    "task": "gameof24",
@@ -3613,7 +4722,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/208": {
    "task": "gameof24",
@@ -3626,7 +4739,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/209": {
    "task": "gameof24",
@@ -3639,7 +4756,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/210": {
    "task": "gameof24",
@@ -3652,20 +4773,28 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/211": {
    "task": "gameof24",
    "index": 211,
    "pid": "211",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/212": {
    "task": "gameof24",
@@ -3678,7 +4807,11 @@
    "path_length": 2,
    "path_end": "tree frozen at step 3",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/213": {
    "task": "gameof24",
@@ -3691,7 +4824,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/214": {
    "task": "gameof24",
@@ -3704,7 +4841,11 @@
    "path_length": 2,
    "path_end": "tree frozen at step 3",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/215": {
    "task": "gameof24",
@@ -3717,7 +4858,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/216": {
    "task": "gameof24",
@@ -3730,7 +4875,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/217": {
    "task": "gameof24",
@@ -3743,7 +4892,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/218": {
    "task": "gameof24",
@@ -3756,7 +4909,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/219": {
    "task": "gameof24",
@@ -3769,7 +4926,11 @@
    "path_length": 4,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/220": {
    "task": "gameof24",
@@ -3782,7 +4943,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/221": {
    "task": "gameof24",
@@ -3795,7 +4960,11 @@
    "path_length": 1,
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/222": {
    "task": "gameof24",
@@ -3808,7 +4977,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/223": {
    "task": "gameof24",
@@ -3821,7 +4994,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/224": {
    "task": "gameof24",
@@ -3834,7 +5011,11 @@
    "path_length": 4,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/225": {
    "task": "gameof24",
@@ -3847,7 +5028,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/226": {
    "task": "gameof24",
@@ -3860,7 +5045,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/227": {
    "task": "gameof24",
@@ -3873,7 +5062,11 @@
    "path_length": 1,
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/228": {
    "task": "gameof24",
@@ -3886,7 +5079,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/229": {
    "task": "gameof24",
@@ -3899,7 +5096,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/230": {
    "task": "gameof24",
@@ -3912,7 +5113,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/231": {
    "task": "gameof24",
@@ -3925,7 +5130,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/232": {
    "task": "gameof24",
@@ -3938,7 +5147,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/233": {
    "task": "gameof24",
@@ -3951,7 +5164,11 @@
    "path_length": 1,
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/234": {
    "task": "gameof24",
@@ -3964,7 +5181,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/235": {
    "task": "gameof24",
@@ -3977,7 +5198,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/236": {
    "task": "gameof24",
@@ -3990,7 +5215,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/237": {
    "task": "gameof24",
@@ -4003,20 +5232,28 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/238": {
    "task": "gameof24",
    "index": 238,
    "pid": "238",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/239": {
    "task": "gameof24",
@@ -4029,7 +5266,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/240": {
    "task": "gameof24",
@@ -4042,7 +5283,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/241": {
    "task": "gameof24",
@@ -4055,7 +5300,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/242": {
    "task": "gameof24",
@@ -4068,7 +5317,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/243": {
    "task": "gameof24",
@@ -4081,20 +5334,28 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/244": {
    "task": "gameof24",
    "index": 244,
    "pid": "244",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/245": {
    "task": "gameof24",
@@ -4107,7 +5368,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/246": {
    "task": "gameof24",
@@ -4120,7 +5385,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/247": {
    "task": "gameof24",
@@ -4133,20 +5402,28 @@
    "path_length": 8,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/248": {
    "task": "gameof24",
    "index": 248,
    "pid": "248",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/249": {
    "task": "gameof24",
@@ -4159,7 +5436,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/250": {
    "task": "gameof24",
@@ -4172,7 +5453,11 @@
    "path_length": 4,
    "path_end": "tree frozen at step 5",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/251": {
    "task": "gameof24",
@@ -4185,20 +5470,28 @@
    "path_length": 4,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/252": {
    "task": "gameof24",
    "index": 252,
    "pid": "252",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/253": {
    "task": "gameof24",
@@ -4211,7 +5504,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/254": {
    "task": "gameof24",
@@ -4224,7 +5521,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/255": {
    "task": "gameof24",
@@ -4237,7 +5538,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/256": {
    "task": "gameof24",
@@ -4250,7 +5555,11 @@
    "path_length": 1,
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/257": {
    "task": "gameof24",
@@ -4263,7 +5572,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/258": {
    "task": "gameof24",
@@ -4276,7 +5589,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/259": {
    "task": "gameof24",
@@ -4289,7 +5606,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/260": {
    "task": "gameof24",
@@ -4302,7 +5623,11 @@
    "path_length": 2,
    "path_end": "tree frozen at step 3",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/261": {
    "task": "gameof24",
@@ -4315,7 +5640,11 @@
    "path_length": 4,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/262": {
    "task": "gameof24",
@@ -4328,7 +5657,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/263": {
    "task": "gameof24",
@@ -4341,7 +5674,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/264": {
    "task": "gameof24",
@@ -4354,7 +5691,11 @@
    "path_length": 4,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/265": {
    "task": "gameof24",
@@ -4367,7 +5708,11 @@
    "path_length": 1,
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/266": {
    "task": "gameof24",
@@ -4380,7 +5725,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/267": {
    "task": "gameof24",
@@ -4393,7 +5742,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/268": {
    "task": "gameof24",
@@ -4406,7 +5759,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/269": {
    "task": "gameof24",
@@ -4419,7 +5776,11 @@
    "path_length": 5,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/270": {
    "task": "gameof24",
@@ -4432,7 +5793,11 @@
    "path_length": 2,
    "path_end": "tree frozen at step 3",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/271": {
    "task": "gameof24",
@@ -4445,7 +5810,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/272": {
    "task": "gameof24",
@@ -4458,7 +5827,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/273": {
    "task": "gameof24",
@@ -4471,7 +5844,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/274": {
    "task": "gameof24",
@@ -4484,7 +5861,11 @@
    "path_length": 3,
    "path_end": "tree frozen at step 4",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/275": {
    "task": "gameof24",
@@ -4497,7 +5878,11 @@
    "path_length": 5,
    "path_end": "tree frozen at step 6",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/276": {
    "task": "gameof24",
@@ -4510,7 +5895,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/277": {
    "task": "gameof24",
@@ -4523,7 +5912,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/278": {
    "task": "gameof24",
@@ -4536,7 +5929,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "gameof24/279": {
    "task": "gameof24",
@@ -4549,7 +5946,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/280": {
    "task": "gameof24",
@@ -4562,7 +5963,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/281": {
    "task": "gameof24",
@@ -4575,7 +5980,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/282": {
    "task": "gameof24",
@@ -4588,7 +5997,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/283": {
    "task": "gameof24",
@@ -4601,7 +6014,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/284": {
    "task": "gameof24",
@@ -4614,7 +6031,11 @@
    "path_length": 1,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/285": {
    "task": "gameof24",
@@ -4627,7 +6048,11 @@
    "path_length": 1,
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/286": {
    "task": "gameof24",
@@ -4640,7 +6065,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/287": {
    "task": "gameof24",
@@ -4653,7 +6082,11 @@
    "path_length": 2,
    "path_end": "tree frozen at step 3",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/288": {
    "task": "gameof24",
@@ -4666,7 +6099,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/289": {
    "task": "gameof24",
@@ -4679,7 +6116,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/290": {
    "task": "gameof24",
@@ -4692,7 +6133,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/291": {
    "task": "gameof24",
@@ -4705,7 +6150,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/292": {
    "task": "gameof24",
@@ -4718,7 +6167,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/293": {
    "task": "gameof24",
@@ -4731,7 +6184,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/294": {
    "task": "gameof24",
@@ -4744,7 +6201,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/295": {
    "task": "gameof24",
@@ -4757,7 +6218,11 @@
    "path_length": 3,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/296": {
    "task": "gameof24",
@@ -4770,7 +6235,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/297": {
    "task": "gameof24",
@@ -4783,7 +6252,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/298": {
    "task": "gameof24",
@@ -4796,7 +6269,11 @@
    "path_length": 2,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "gameof24/299": {
    "task": "gameof24",
@@ -4809,7 +6286,11 @@
    "path_length": 4,
    "path_end": "solve ended",
    "skipped_steps": [],
-   "others_sharing": 293
+   "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   }
  },
  "trees": {

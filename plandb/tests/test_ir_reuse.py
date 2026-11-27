@@ -573,16 +573,18 @@ def make_baseline(test_dir, task, questions, invalid=(), missing=()):
     (data / "data.json").write_text(json.dumps([{"pid": str(i)} for i in range(questions)]))
     results = test_dir / task / "results" / "C0"
     results.mkdir(parents=True)
-    scores = {}
     for i in range(questions):
         if i in missing:
             continue
         output = output_of(values=bindings(str(i)), steps=PATH_A if i % 2 else PATH_B, pid=str(i))
         if i in invalid:
             output["query_abstraction"]["valid"] = False
+        # Answers the offline scorer marks correct when i % 3 == 0: the integer scorers read the tag,
+        # the GameOf24 scorer the "Answer:" section after it.
+        output.update(query="Use [1, 2, 3, 4] to make 24.", answer="5",
+                      direct_output="<answer>5</answer> Answer: (1+2+3)*4" if i % 3 == 0
+                      else "<answer>6</answer> Answer: 1+2+3+4")
         (results / f"output_{i}.json").write_text(json.dumps(output))
-        scores[str(i)] = {"true_false": i % 3 == 0}
-    (results / "finalresults_direct_output.json").write_text(json.dumps(scores))
 
 
 def test_build_store_script_writes_the_merged_store(tmp_path, monkeypatch, capsys):
@@ -590,7 +592,7 @@ def test_build_store_script_writes_the_merged_store(tmp_path, monkeypatch, capsy
     make_baseline(tmp_path, "amc23", 2, missing=(1,))
     make_baseline(tmp_path, "gameof24", 4)
     module = load_build_store(monkeypatch, tmp_path)
-    monkeypatch.setattr(sys, "argv", ["build_store.py", "--label", "C0", "--scorer", "judge"])
+    monkeypatch.setattr(sys, "argv", ["build_store.py", "--label", "C0"])
     module.main()
     store = TreeStore(str(tmp_path / "tree_reuse" / "C0" / "store.json"))
     assert store.baseline_label == "C0" and len(store.trees) == 1
@@ -598,39 +600,17 @@ def test_build_store_script_writes_the_merged_store(tmp_path, monkeypatch, capsy
     assert store.questions["amc23/1"]["reason"] == "no output file"
     assert sum(q["eligible"] for q in store.questions.values()) == 7
     assert store.correct("gameof24/3") and not store.correct("gameof24/1")
-    assert "predicted hits in experiment other" in capsys.readouterr().out
+    out = capsys.readouterr().out
+    assert "predicted hits in experiment other" in out and "correctness from the offline scorer" in out
     with pytest.raises(SystemExit):  # does not overwrite
         module.main()
-
-
-def test_build_store_script_with_the_offline_scorer(tmp_path, monkeypatch, capsys):
-    make_baseline(tmp_path, "aime24", 3, invalid=(0,))
-    make_baseline(tmp_path, "amc23", 2, missing=(1,))
-    make_baseline(tmp_path, "gameof24", 4)
-    for task in ("aime24", "amc23", "gameof24"):  # the offline scorer must not need the judge's scores
-        results = tmp_path / task / "results" / "C0"
-        (results / "finalresults_direct_output.json").unlink()
-        for path in results.glob("output_*.json"):  # every output wrong except aime24/1
-            output = json.loads(path.read_text())
-            right = task == "aime24" and path.name == "output_1.json"
-            output.update(query="Use [1, 2, 3, 4] to make 24.", answer="5",
-                          direct_output="<answer>5</answer>" if right else "<answer>6</answer> Answer: 1+2+3+4")
-            path.write_text(json.dumps(output))
-    module = load_build_store(monkeypatch, tmp_path)
-    monkeypatch.setattr(sys, "argv", ["build_store.py", "--label", "C0"])  # --scorer offline is the default
-    module.main()
-    store = TreeStore(str(tmp_path / "tree_reuse" / "C0" / "store.json"))
-    # the same eligible questions as with the judge's scores: every output is scored
-    assert sum(q["eligible"] for q in store.questions.values()) == 7
-    assert store.correct("aime24/1") and not store.correct("aime24/2")
-    assert "correctness from the offline scorer" in capsys.readouterr().out
 
 
 def test_build_store_script_with_bindings(tmp_path, monkeypatch, capsys):
     for task in ("aime24", "amc23", "gameof24"):
         make_baseline(tmp_path, task, 3)
     module = load_build_store(monkeypatch, tmp_path)
-    monkeypatch.setattr(sys, "argv", ["build_store.py", "--label", "C0", "--bindings", "--scorer", "judge"])
+    monkeypatch.setattr(sys, "argv", ["build_store.py", "--label", "C0", "--bindings"])
     module.main()
     store = TreeStore(str(tmp_path / "tree_reuse" / "C0" / "store_bindings.json"))
     assert store.bindings and all("values" in n for t in store.trees.values() for i, n in t["nodes"].items() if i != ROOT)
@@ -845,7 +825,7 @@ def test_score_store_script_writes_the_scored_store_and_q_star(tmp_path, monkeyp
     folder = tmp_path / "tree_reuse" / "C0"
     store = TreeStore(str(folder / "store_scored.json"))
     assert store.scored and not TreeStore(str(folder / "store.json")).scored
-    # Offline correctness, not the judge's (the judge marked i % 3 == 0 correct).
+    # The test overwrote the answers: correct when i is odd.
     assert [store.questions[f"gameof24/{i}"]["offline_correct"] for i in range(4)] == [False, True, False, True]
     q_star = json.loads((folder / "comparison_set.json").read_text())["questions"]
     assert len(q_star) == 12  # paths A and B part after their shared first step

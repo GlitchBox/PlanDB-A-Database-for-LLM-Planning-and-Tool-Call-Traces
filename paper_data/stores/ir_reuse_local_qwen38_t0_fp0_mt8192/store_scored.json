@@ -18,7 +18,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "aime24/1": {
    "task": "aime24",
@@ -31,7 +35,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "aime24/2": {
    "task": "aime24",
@@ -45,6 +53,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   },
    "key": [
     [
      "COMBINATION"
@@ -73,6 +85,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "COUNT_SECOND_PLAYER_WINS"
@@ -92,6 +108,10 @@
    "path_end": "tree frozen at step 3",
    "skipped_steps": [],
    "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_GEOMETRIC_CONSTRAINT"
@@ -117,6 +137,10 @@
    "path_end": "tree frozen at step 5",
    "skipped_steps": [],
    "others_sharing": 1,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "COUNT_INTERSECTIONS"
@@ -135,7 +159,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "aime24/7": {
    "task": "aime24",
@@ -149,6 +177,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 1,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "COUNT_NONNEGATIVE_INTEGER_TRIPLES"
@@ -167,7 +199,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "aime24/9": {
    "task": "aime24",
@@ -181,6 +217,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 1,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "HAS_SUBSET_COUNT"
@@ -203,6 +243,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 1,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "MAX_REAL_PART_OF_AZ_PLUS_B_OVER_Z_GIVEN_ABS_Z"
@@ -222,6 +266,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 1,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "COUNT_VALID_GRIDS"
@@ -241,6 +289,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_WALK_TIME"
@@ -260,6 +312,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   },
    "key": [
     [
      "HAS_DIGIT_COUNT",
@@ -289,6 +345,10 @@
    "path_end": "tree frozen at step 4",
    "skipped_steps": [],
    "others_sharing": 3,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "COUNT_LATTICE_PATHS_WITH_TURNS"
@@ -308,6 +368,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   },
    "key": [
     [
      "IS_LEAST_PRIME_WITH_PROPERTY"
@@ -329,7 +393,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "aime24/17": {
    "task": "aime24",
@@ -343,6 +411,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   },
    "key": [
     [
      "COUNT_INSCRIBED_RECTANGLES"
@@ -362,6 +434,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   },
    "key": [
     [
      "COMPUTE_PRODUCT_AB_AC"
@@ -381,6 +457,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 1,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "COUNT_MAXIMAL_UNIFORM_GRID_CONFIGURATIONS"
@@ -400,6 +480,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 1,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "MIN_BASE_WITH_COUNT_GT"
@@ -419,6 +503,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   },
    "key": [
     [
      "CALCULATE_HEXAGON_SIDE_LENGTH"
@@ -438,6 +526,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   },
    "key": [
     [
      "GREATEST_LOWER_BOUND_OF_SQUARED_DIAGONAL_BD"
@@ -457,6 +549,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   },
    "key": [
     [
      "HAS_MEDIAN",
@@ -481,6 +577,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_SET_INTERSECTION_COUNT"
@@ -500,6 +600,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 3,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "CALCULATE_AP_SUM_M_N"
@@ -519,6 +623,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   },
    "key": [
     [
      "CALCULATE_INTERNAL_TANGENCY_RADIUS"
@@ -547,6 +655,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   },
    "key": [
     [
      "DISPHENOID_VOLUME"
@@ -578,6 +690,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 1,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_GEOMETRIC_LENGTH"
@@ -597,6 +713,10 @@
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
    "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   },
    "key": [
     [
      "PRODUCT_OF_ROOTS_OF_UNITY_EXPRESSION"
@@ -619,6 +739,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 3,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "MEETING_DISTANCE_FROM_START"
@@ -637,7 +761,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "amc23/2": {
    "task": "amc23",
@@ -651,6 +779,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "ACUTE_ANGLE_BETWEEN_LINES"
@@ -670,6 +802,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 2,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "EVALUATE_EXPRESSION"
@@ -689,6 +825,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_TOURNAMENT_CONSTRAINTS"
@@ -711,6 +851,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 4,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "COUNT_SOLUTIONS"
@@ -730,6 +874,10 @@
    "path_end": "tree frozen at step 4",
    "skipped_steps": [],
    "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   },
    "key": [
     [
      "MAX_IMAGINARY_PART_OF_Z_GIVEN_MODULUS_CONSTRAINT"
@@ -755,6 +903,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 1,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "CALCULATE_LANDING_PROBABILITY"
@@ -776,7 +928,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "amc23/9": {
    "task": "amc23",
@@ -790,6 +946,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_FOR_PIZZA_WEIGHT"
@@ -821,6 +981,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   },
    "key": [
     [
      "COMPUTE_ROW_SUM"
@@ -843,6 +1007,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   },
    "key": [
     [
      "HAS_VERTEX_DISTANCE_PROBABILITY"
@@ -867,7 +1035,11 @@
    "path_length": 0,
    "path_end": "tree frozen at step 1",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "amc23/13": {
    "task": "amc23",
@@ -881,6 +1053,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 1,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "COUNT_SOLUTIONS"
@@ -899,7 +1075,11 @@
    "path_length": 0,
    "path_end": "tree frozen at step 1",
    "skipped_steps": [],
-   "others_sharing": 4
+   "others_sharing": 4,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "amc23/15": {
    "task": "amc23",
@@ -913,6 +1093,10 @@
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
    "others_sharing": 4,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "TAN_N_COEFF"
@@ -932,6 +1116,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "COUNT_DIVISIBLE_PERFECT_SQUARES"
@@ -950,7 +1138,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "amc23/18": {
    "task": "amc23",
@@ -964,6 +1156,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   },
    "key": [
     [
      "PROBABILITY_RUNNING_SUM_EQUALS_TARGET"
@@ -985,7 +1181,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "amc23/20": {
    "task": "amc23",
@@ -999,6 +1199,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 2,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "COUNT_DATES_WITH_EVEN_DIGIT_FREQUENCIES"
@@ -1018,6 +1222,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 1,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_MEAN_SYSTEM"
@@ -1037,6 +1245,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   },
    "key": [
     [
      "SUM"
@@ -1070,7 +1282,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "amc23/24": {
    "task": "amc23",
@@ -1084,6 +1300,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 1,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "MAX_AREA_ISOSCELES_TRAPEZOID"
@@ -1106,6 +1326,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 1,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SATISFIES_EQUATION"
@@ -1128,6 +1352,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   },
    "key": [
     [
      "DIVIDE"
@@ -1158,7 +1386,11 @@
    "path_length": 0,
    "path_end": "tree frozen at step 1",
    "skipped_steps": [],
-   "others_sharing": 2
+   "others_sharing": 2,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   }
   },
   "amc23/28": {
    "task": "amc23",
@@ -1172,6 +1404,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   },
    "key": [
     [
      "FROBENIUS_NUMBER"
@@ -1193,7 +1429,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "amc23/30": {
    "task": "amc23",
@@ -1207,6 +1447,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 3,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_FOR_ORIGINAL_PRICE"
@@ -1225,7 +1469,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "amc23/32": {
    "task": "amc23",
@@ -1238,7 +1486,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "amc23/33": {
    "task": "amc23",
@@ -1252,6 +1504,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   },
    "key": [
     [
      "HYPOTENUSE"
@@ -1286,6 +1542,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": true
+   },
    "key": [
     [
      "MM_TO_CM"
@@ -1311,6 +1571,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 1,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "MINIMUM_TURNS_TO_GUARANTEE_HIT"
@@ -1330,6 +1594,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 4,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "COUNT_POSITIVE_INTERVALS"
@@ -1349,6 +1617,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 4,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "COUNT_REAL_DOMAIN_INTEGERS"
@@ -1367,7 +1639,11 @@
    "path_length": 0,
    "path_end": "tree frozen at step 1",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "amc23/39": {
    "task": "amc23",
@@ -1381,6 +1657,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 4,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "CALCULATE_AREA"
@@ -1400,6 +1680,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -1419,6 +1703,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -1438,6 +1726,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -1457,6 +1749,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -1476,6 +1772,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -1495,6 +1795,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -1514,6 +1818,10 @@
    "path_end": "tree frozen at step 3",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -1533,6 +1841,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -1552,6 +1864,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -1571,6 +1887,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -1582,7 +1902,7 @@
    "task": "gameof24",
    "index": 10,
    "pid": "10",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
@@ -1590,6 +1910,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -1609,6 +1933,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -1628,6 +1956,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -1647,6 +1979,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -1666,6 +2002,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -1685,6 +2025,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -1696,7 +2040,7 @@
    "task": "gameof24",
    "index": 16,
    "pid": "16",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
@@ -1704,6 +2048,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -1723,6 +2071,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -1742,6 +2094,10 @@
    "path_end": "tree frozen at step 3",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -1761,6 +2117,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -1780,6 +2140,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -1799,6 +2163,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -1818,6 +2186,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -1837,6 +2209,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -1848,7 +2224,7 @@
    "task": "gameof24",
    "index": 24,
    "pid": "24",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
@@ -1856,6 +2232,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -1875,6 +2255,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -1894,6 +2278,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -1905,7 +2293,7 @@
    "task": "gameof24",
    "index": 27,
    "pid": "27",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
@@ -1913,6 +2301,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -1932,6 +2324,10 @@
    "path_end": "tree frozen at step 4",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -1951,6 +2347,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -1970,6 +2370,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -1989,6 +2393,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2008,6 +2416,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2027,6 +2439,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2046,6 +2462,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2065,6 +2485,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2084,6 +2508,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2103,6 +2531,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2122,6 +2554,10 @@
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2140,7 +2576,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "gameof24/40": {
    "task": "gameof24",
@@ -2154,6 +2594,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -2173,6 +2617,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -2184,7 +2632,7 @@
    "task": "gameof24",
    "index": 42,
    "pid": "42",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
@@ -2192,6 +2640,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -2211,6 +2663,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2230,6 +2686,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2241,7 +2701,7 @@
    "task": "gameof24",
    "index": 45,
    "pid": "45",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
@@ -2249,6 +2709,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2268,6 +2732,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2287,6 +2755,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2306,6 +2778,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2325,6 +2801,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2344,6 +2824,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2363,6 +2847,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2382,6 +2870,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -2401,6 +2893,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2420,6 +2916,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2439,6 +2939,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2450,7 +2954,7 @@
    "task": "gameof24",
    "index": 56,
    "pid": "56",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
@@ -2458,6 +2962,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2477,6 +2985,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2496,6 +3008,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2515,6 +3031,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2534,6 +3054,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -2553,6 +3077,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2572,6 +3100,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -2591,6 +3123,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2610,6 +3146,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2629,6 +3169,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2648,6 +3192,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -2667,6 +3215,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -2686,6 +3238,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2705,6 +3261,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -2724,6 +3284,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -2743,6 +3307,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2762,6 +3330,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2781,6 +3353,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2792,7 +3368,7 @@
    "task": "gameof24",
    "index": 74,
    "pid": "74",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
@@ -2800,6 +3376,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -2819,6 +3399,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2838,6 +3422,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2857,6 +3445,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2876,6 +3468,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -2895,6 +3491,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2914,6 +3514,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2933,6 +3537,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2952,6 +3560,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2971,6 +3583,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -2990,6 +3606,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3009,6 +3629,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3028,6 +3652,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3047,6 +3675,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3066,6 +3698,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3085,6 +3721,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3104,6 +3744,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3123,6 +3767,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3142,6 +3790,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3161,6 +3813,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -3179,7 +3835,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "gameof24/95": {
    "task": "gameof24",
@@ -3193,6 +3853,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3211,7 +3875,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "gameof24/97": {
    "task": "gameof24",
@@ -3225,6 +3893,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3244,6 +3916,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -3255,7 +3931,7 @@
    "task": "gameof24",
    "index": 99,
    "pid": "99",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
@@ -3263,6 +3939,10 @@
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3281,7 +3961,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "gameof24/101": {
    "task": "gameof24",
@@ -3295,6 +3979,10 @@
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3314,6 +4002,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3333,6 +4025,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3351,7 +4047,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "gameof24/105": {
    "task": "gameof24",
@@ -3364,7 +4064,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "gameof24/106": {
    "task": "gameof24",
@@ -3378,6 +4082,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3397,6 +4105,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3416,6 +4128,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3435,6 +4151,10 @@
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3446,7 +4166,7 @@
    "task": "gameof24",
    "index": 110,
    "pid": "110",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
@@ -3454,6 +4174,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3465,7 +4189,7 @@
    "task": "gameof24",
    "index": 111,
    "pid": "111",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
@@ -3473,6 +4197,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3484,7 +4212,7 @@
    "task": "gameof24",
    "index": 112,
    "pid": "112",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
@@ -3492,6 +4220,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3511,6 +4243,10 @@
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3530,6 +4266,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3549,6 +4289,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3568,6 +4312,10 @@
    "path_end": "tree frozen at step 4",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3579,7 +4327,7 @@
    "task": "gameof24",
    "index": 117,
    "pid": "117",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
@@ -3587,6 +4335,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3606,6 +4358,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3625,6 +4381,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3644,6 +4404,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3663,6 +4427,10 @@
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3674,7 +4442,7 @@
    "task": "gameof24",
    "index": 122,
    "pid": "122",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
@@ -3682,6 +4450,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3701,6 +4473,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3712,7 +4488,7 @@
    "task": "gameof24",
    "index": 124,
    "pid": "124",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
@@ -3720,6 +4496,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3738,7 +4518,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "gameof24/126": {
    "task": "gameof24",
@@ -3752,6 +4536,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3771,6 +4559,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 2,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3790,6 +4582,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3809,6 +4605,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -3828,6 +4628,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3847,6 +4651,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3866,6 +4674,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3885,6 +4697,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3904,6 +4720,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3923,6 +4743,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3942,6 +4766,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3961,6 +4789,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3980,6 +4812,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -3999,6 +4835,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4018,6 +4858,10 @@
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4037,6 +4881,10 @@
    "path_end": "tree frozen at step 3",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -4056,6 +4904,10 @@
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -4075,6 +4927,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4094,6 +4950,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -4113,6 +4973,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4132,6 +4996,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4151,6 +5019,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -4170,6 +5042,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4189,6 +5065,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4200,7 +5080,7 @@
    "task": "gameof24",
    "index": 150,
    "pid": "150",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
@@ -4208,6 +5088,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -4227,6 +5111,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -4246,6 +5134,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -4265,6 +5157,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4284,6 +5180,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4303,6 +5203,10 @@
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4322,6 +5226,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4341,6 +5249,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4360,6 +5272,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -4379,6 +5295,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -4398,6 +5318,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4417,6 +5341,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4436,6 +5364,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4455,6 +5387,10 @@
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4474,6 +5410,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4485,7 +5425,7 @@
    "task": "gameof24",
    "index": 165,
    "pid": "165",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
@@ -4493,6 +5433,10 @@
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4512,6 +5456,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4531,6 +5479,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -4550,6 +5502,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4569,6 +5525,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -4588,6 +5548,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4607,6 +5571,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4626,6 +5594,10 @@
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4645,6 +5617,10 @@
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4664,6 +5640,10 @@
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4683,6 +5663,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4694,7 +5678,7 @@
    "task": "gameof24",
    "index": 176,
    "pid": "176",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
@@ -4702,6 +5686,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4721,6 +5709,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4732,7 +5724,7 @@
    "task": "gameof24",
    "index": 178,
    "pid": "178",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
@@ -4740,6 +5732,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4759,6 +5755,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4770,7 +5770,7 @@
    "task": "gameof24",
    "index": 180,
    "pid": "180",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
@@ -4778,6 +5778,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4797,6 +5801,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4816,6 +5824,10 @@
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4835,6 +5847,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -4854,6 +5870,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4873,6 +5893,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4892,6 +5916,10 @@
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4911,6 +5939,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4930,6 +5962,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4949,6 +5985,10 @@
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4968,6 +6008,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -4987,6 +6031,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5006,6 +6054,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5025,6 +6077,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -5044,6 +6100,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5063,6 +6123,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5074,7 +6138,7 @@
    "task": "gameof24",
    "index": 196,
    "pid": "196",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
@@ -5082,6 +6146,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5101,6 +6169,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5120,6 +6192,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5139,6 +6215,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5150,7 +6230,7 @@
    "task": "gameof24",
    "index": 200,
    "pid": "200",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
@@ -5158,6 +6238,10 @@
    "path_end": "tree frozen at step 4",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5177,6 +6261,10 @@
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5196,6 +6284,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5215,6 +6307,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -5234,6 +6330,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -5253,6 +6353,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5272,6 +6376,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5291,6 +6399,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5310,6 +6422,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5329,6 +6445,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5348,6 +6468,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -5359,7 +6483,7 @@
    "task": "gameof24",
    "index": 211,
    "pid": "211",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
@@ -5367,6 +6491,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5386,6 +6514,10 @@
    "path_end": "tree frozen at step 3",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5405,6 +6537,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5424,6 +6560,10 @@
    "path_end": "tree frozen at step 3",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5443,6 +6583,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5462,6 +6606,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5481,6 +6629,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5500,6 +6652,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5519,6 +6675,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5538,6 +6698,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5557,6 +6721,10 @@
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5576,6 +6744,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5595,6 +6767,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5614,6 +6790,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5633,6 +6813,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5652,6 +6836,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5671,6 +6859,10 @@
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5690,6 +6882,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -5709,6 +6905,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5728,6 +6928,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5747,6 +6951,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5766,6 +6974,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5785,6 +6997,10 @@
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5804,6 +7020,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5823,6 +7043,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -5842,6 +7066,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5861,6 +7089,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5872,7 +7104,7 @@
    "task": "gameof24",
    "index": 238,
    "pid": "238",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
@@ -5880,6 +7112,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5899,6 +7135,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5918,6 +7158,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5937,6 +7181,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5956,6 +7204,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -5975,6 +7227,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -5986,7 +7242,7 @@
    "task": "gameof24",
    "index": 244,
    "pid": "244",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
@@ -5994,6 +7250,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6013,6 +7273,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6032,6 +7296,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6051,6 +7319,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6062,7 +7334,7 @@
    "task": "gameof24",
    "index": 248,
    "pid": "248",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
@@ -6070,6 +7342,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6089,6 +7365,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6108,6 +7388,10 @@
    "path_end": "tree frozen at step 5",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6127,6 +7411,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6138,7 +7426,7 @@
    "task": "gameof24",
    "index": 252,
    "pid": "252",
-   "correct": false,
+   "correct": true,
    "fingerprint": "ec21bb5f86b0e8fde9c572ebc902413ca3ca53ce4a9032d347199d18dd063640",
    "eligible": true,
    "reason": null,
@@ -6146,6 +7434,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6165,6 +7457,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6184,6 +7480,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6203,6 +7503,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6222,6 +7526,10 @@
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6241,6 +7549,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6260,6 +7572,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6279,6 +7595,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6298,6 +7618,10 @@
    "path_end": "tree frozen at step 3",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -6317,6 +7641,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6336,6 +7664,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6355,6 +7687,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -6374,6 +7710,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6393,6 +7733,10 @@
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6412,6 +7756,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6431,6 +7779,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6450,6 +7802,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -6469,6 +7825,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6488,6 +7848,10 @@
    "path_end": "tree frozen at step 3",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6507,6 +7871,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6526,6 +7894,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6545,6 +7917,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6564,6 +7940,10 @@
    "path_end": "tree frozen at step 4",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6583,6 +7963,10 @@
    "path_end": "tree frozen at step 6",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6602,6 +7986,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6621,6 +8009,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6639,7 +8031,11 @@
    "path_length": 0,
    "path_end": "query invalid",
    "skipped_steps": [],
-   "others_sharing": 0
+   "others_sharing": 0,
+   "predicted_hit": {
+    "other": false,
+    "all": false
+   }
   },
   "gameof24/279": {
    "task": "gameof24",
@@ -6653,6 +8049,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6672,6 +8072,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6691,6 +8095,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6710,6 +8118,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6729,6 +8141,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6748,6 +8164,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6767,6 +8187,10 @@
    "path_end": "tree frozen at step 2",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6786,6 +8210,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6805,6 +8233,10 @@
    "path_end": "tree frozen at step 3",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6824,6 +8256,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6843,6 +8279,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "FIND_ARITHMETIC_EXPRESSION"
@@ -6862,6 +8302,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6881,6 +8325,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6900,6 +8348,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6919,6 +8371,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6938,6 +8394,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6957,6 +8417,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6976,6 +8440,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -6995,6 +8463,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -7014,6 +8486,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"
@@ -7033,6 +8509,10 @@
    "path_end": "solve ended",
    "skipped_steps": [],
    "others_sharing": 293,
+   "predicted_hit": {
+    "other": true,
+    "all": true
+   },
    "key": [
     [
      "SOLVE_24_GAME"

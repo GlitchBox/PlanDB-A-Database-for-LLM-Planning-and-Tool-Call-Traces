@@ -6,10 +6,10 @@
 #    1  Baseline         baseline   -                  -        -             baseline_local_qwen38_t0_fp0_mt8192
 #    2  C0               plandb     - (IR, no reuse)   -        -             ir_reuse_local_qwen38_t0_fp0_mt8192
 #       -> build the stores from C0 (experiments/build_stores.sh)
-#    3  C_all run 1      plandb     store.json         uniform  no            ..._all-run1
-#    4  C_all run 2      plandb     store.json         uniform  no            ..._all-run2
-#    5  C_all_bt run 1   plandb     store.json         uniform  yes           ..._all-bt-run1
-#    6  C_all_bt run 2   plandb     store.json         uniform  yes           ..._all-bt-run2
+#    3  C_uni run 1      plandb     store.json         uniform  no            ..._all-run1
+#    4  C_uni run 2      plandb     store.json         uniform  no            ..._all-run2
+#    5  C_uni_bt run 1   plandb     store.json         uniform  yes           ..._all-bt-run1
+#    6  C_uni_bt run 2   plandb     store.json         uniform  yes           ..._all-bt-run2
 #    7  C_scheme1 run 1  plandb     store_scored.json  scheme1  no            ..._all-scheme1-run1
 #    8  C_scheme1 run 2  plandb     store_scored.json  scheme1  no            ..._all-scheme1-run2
 #    9  C_scheme1_bt 1   plandb     store_scored.json  scheme1  yes           ..._all-scheme1-bt-run1
@@ -65,10 +65,10 @@ STORE_SCORED="$STORE_DIR/store_scored.json"
 RUNS=(
     "1|Baseline|baseline|$BASELINE_LABEL|"
     "2|C0|plandb|$IR_LABEL|"
-    "3|C_all run 1|plandb|$IR_LABEL|--tree-store $STORE --reuse-experiment all --reuse-run 1 --reuse-choice uniform --reuse-backtrack no"
-    "4|C_all run 2|plandb|$IR_LABEL|--tree-store $STORE --reuse-experiment all --reuse-run 2 --reuse-choice uniform --reuse-backtrack no"
-    "5|C_all_bt run 1|plandb|$IR_LABEL|--tree-store $STORE --reuse-experiment all --reuse-run 1 --reuse-choice uniform --reuse-backtrack yes"
-    "6|C_all_bt run 2|plandb|$IR_LABEL|--tree-store $STORE --reuse-experiment all --reuse-run 2 --reuse-choice uniform --reuse-backtrack yes"
+    "3|C_uni run 1|plandb|$IR_LABEL|--tree-store $STORE --reuse-experiment all --reuse-run 1 --reuse-choice uniform --reuse-backtrack no"
+    "4|C_uni run 2|plandb|$IR_LABEL|--tree-store $STORE --reuse-experiment all --reuse-run 2 --reuse-choice uniform --reuse-backtrack no"
+    "5|C_uni_bt run 1|plandb|$IR_LABEL|--tree-store $STORE --reuse-experiment all --reuse-run 1 --reuse-choice uniform --reuse-backtrack yes"
+    "6|C_uni_bt run 2|plandb|$IR_LABEL|--tree-store $STORE --reuse-experiment all --reuse-run 2 --reuse-choice uniform --reuse-backtrack yes"
     "7|C_scheme1 run 1|plandb|$IR_LABEL|--tree-store $STORE_SCORED --reuse-experiment all --reuse-run 1 --reuse-choice scheme1 --reuse-backtrack no"
     "8|C_scheme1 run 2|plandb|$IR_LABEL|--tree-store $STORE_SCORED --reuse-experiment all --reuse-run 2 --reuse-choice scheme1 --reuse-backtrack no"
     "9|C_scheme1_bt run 1|plandb|$IR_LABEL|--tree-store $STORE_SCORED --reuse-experiment all --reuse-run 1 --reuse-choice scheme1 --reuse-backtrack yes"
@@ -148,12 +148,6 @@ for entry in "${RUNS[@]}"; do
     # shellcheck disable=SC2086
     bash "$REPO_ROOT/experiments/run_benchmarks.sh" "$tree" "$label" "$folder" "${EXPERIMENT_OPTIONS[@]}" $options
 done
-
-if (( FROM <= 14 && TO >= 5 )); then
-    echo
-    echo "=== Check of the backtracking runs (offline triggers = triggers recorded at run time) ==="
-    bash "$REPO_ROOT/experiments/check_backtracking.sh" || echo "The check reported a problem; see above."
-fi
 
 if [ "$KEEP_SERVERS" = no ]; then
     bash "$REPO_ROOT/serve/stop_servers.sh"

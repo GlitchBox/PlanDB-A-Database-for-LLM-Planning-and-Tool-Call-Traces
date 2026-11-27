@@ -1,5 +1,5 @@
-"""Score every run of one or more labels without an LLM judge, and write the accuracies side by side
-to a CSV (one column per run), next to the judge's verdicts where the run was judged.
+"""Score every run of one or more labels offline (model-free rules, no LLM), and write the accuracies
+side by side to a CSV (one column per run).
 
 Benchmarks scored (others are skipped):
 - gameof24: the first arithmetic expression in the final answer section must use each of the
@@ -15,13 +15,13 @@ Answers that cannot be read are scored wrong and flagged with a status other tha
 counts them so they can be checked by hand.
 
 The CSV has one row per benchmark (and "all"), statistic, and one column per run. --details writes
-every question's verdict (correct, judge, status, extracted, value) as JSON.
+every question's verdict (correct, status, extracted, value) as JSON.
 
-Run from test/ (standard library only):
+Run from plandb/test/ (standard library only):
     python run_stats/offline_score.py <label> [<label> ...] [--test-dir <dir> ...] [--out <file.csv>] [--details <file.json>]
 Every label is looked up in every --test-dir, so runs kept in separate folders go in one CSV:
     python run_stats/offline_score.py baseline_local_qwen38_t0_fp0_mt8192 ir_reuse_local_qwen38_t0_fp0_mt8192 \\
-        --test-dir reuse_exp/baseline_qwen38/test reuse_exp/test
+        --test-dir ../../baseline/test .
 """
 
 import argparse
@@ -179,18 +179,8 @@ def score_integer(output):
 SCORERS = {"aime24": score_integer, "amc23": score_integer, "gameof24": score_gameof24}
 
 
-def judge_verdicts(test_dir, task, run):
-    """{pid: True/False} from the LLM judge's finalresults_direct_output.json, or None if the run was not judged."""
-    path = os.path.join(test_dir, task, "results", run, "finalresults_direct_output.json")
-    try:
-        with open(path) as f:
-            return {str(pid): bool(r["true_false"]) for pid, r in json.load(f).items()}
-    except (OSError, json.JSONDecodeError, KeyError, TypeError):
-        return None
-
-
 def main():
-    parser = argparse.ArgumentParser(description="Score the runs of one or more labels without an LLM judge.")
+    parser = argparse.ArgumentParser(description="Score the runs of one or more labels offline.")
     parser.add_argument("labels", nargs="+", help="e.g. ir_reuse_local_qwen38_t0_fp0_mt8192")
     parser.add_argument("--test-dir", nargs="+", default=[TEST_DIR],
                         help="folders holding <benchmark>/results; every label is looked up in each (default: this test/ folder)")
@@ -218,20 +208,13 @@ def main():
     for run in runs:
         details[run] = {"test_dir": os.path.abspath(where[run]), "questions": {}}
         for task in benchmarks:
-            judge = judge_verdicts(where[run], task, run)
             for index, d in outputs(where[run], task, run):
                 r = SCORERS[task](d)
-                r["judge"] = judge.get(str(d.get("pid"))) if judge else None
                 details[run]["questions"][f"{task}/{index}"] = r
                 n[(task, "questions")][run] += 1
                 n[(task, "correct")][run] += r["correct"]
                 if r["status"] != "ok":
                     n[(task, f"flagged: {r['status']}")][run] += 1
-                if r["judge"] is not None:
-                    n[(task, "judged")][run] += 1
-                    n[(task, "judge correct")][run] += r["judge"]
-                    n[(task, "offline correct, judge wrong")][run] += r["correct"] and not r["judge"]
-                    n[(task, "offline wrong, judge correct")][run] += r["judge"] and not r["correct"]
 
     flags = sorted({k[1] for k in n if k[1].startswith("flagged: ")})
     rows, table = [], defaultdict(dict)  # table: run -> column -> printed cell
@@ -239,7 +222,6 @@ def main():
         tasks = benchmarks if b == ALL else [b]
         have = [r for r in runs if all(n[(t, "questions")].get(r) for t in tasks)]
         total = lambda key, r: sum(n[(t, key)][r] for t in tasks)
-        judged = [r for r in have if total("judged", r) == total("questions", r)]  # the judge scored every question
         accuracy = {r: 100 * total("correct", r) / total("questions", r) for r in have}
         rows.append(((b, "questions"), {r: total("questions", r) for r in have}))
         rows.append(((b, "correct"), {r: total("correct", r) for r in have}))
@@ -251,9 +233,6 @@ def main():
             rows.append(((b, "mean of benchmark accuracies (%)"), mean))
             for r in have:
                 table[r]["mean"] = f"{mean[r]:.2f}%"
-        rows.append(((b, "judge accuracy (%)"), {r: 100 * total("judge correct", r) / total("questions", r) for r in judged}))
-        for key in ("offline correct, judge wrong", "offline wrong, judge correct"):
-            rows.append(((b, key), {r: total(key, r) for r in judged}))
         for key in flags:
             rows.append(((b, key), {r: total(key, r) for r in have}))
 

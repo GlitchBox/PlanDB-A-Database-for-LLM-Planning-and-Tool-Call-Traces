@@ -12,7 +12,7 @@
 AGENTFLOW_VENV="$REPO_ROOT/envs/agentflow"
 
 # Virtual environment that serves Qwen3.8-27B with vLLM 0.26.0 (separate, because the agents'
-# environment pins vLLM 0.9.2, which cannot load Qwen3.8).
+# environment pins vLLM 0.9.2, as per the original AgentFlow implementation, which cannot load Qwen3.8).
 VLLM_VENV="$REPO_ROOT/envs/vllm"
 
 # Virtual environment of the analysis (tokenizer and matplotlib only).

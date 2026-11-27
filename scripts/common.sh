@@ -59,7 +59,7 @@ for var in AGENTFLOW_VENV VLLM_VENV ANALYSIS_VENV HF_HOME; do
 done
 export HF_HOME
 
-# API keys of the search tools (optional; see api_keys.example.env). Exported, so they take precedence
+# API key of the Google search tool (optional; see api_keys.example.env). Exported, so it takes precedence
 # over any agentflow/.env file.
 if [ -f "$REPO_ROOT/api_keys.env" ]; then
     set -a

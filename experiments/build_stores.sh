@@ -3,7 +3,7 @@
 # in plandb/test/tree_reuse/<C0 folder>/:
 #
 #   store.json            merged abstraction trees (one tree per abstract-query fingerprint; identical steps
-#                         merge into one node). The uniform runs (C_all, C_all_bt) read it.
+#                         merge into one node). The uniform runs (C_uni, C_uni_bt) read it.
 #                         tree_reuse/build_store.py; correctness from the offline scorer.
 #   store_scored.json     store.json plus, on every node, the per-key totals N (visits), R (resolution) and
 #                         E (final-answer correctness from the offline scorer, run_stats/offline_score.py)

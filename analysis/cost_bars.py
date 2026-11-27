@@ -40,12 +40,12 @@ from verdicts import RUNS, TASKS  # noqa: E402
 
 BASELINE = "B"
 CONFIGS = [  # (verdicts configuration, name in the paper, colour, backtracking)
-    ("C_all", "Uniform", "#2a78d6", False),
-    ("C_all_bt", "Uniform + BT", "#2a78d6", True),
-    ("C_sch1", "Scheme 1", "#eb6834", False),
-    ("C_sch1_bt", "Scheme 1 + BT", "#eb6834", True),
-    ("C_sch2", "Scheme 2", "#1baf7a", False),
-    ("C_sch2_bt", "Scheme 2 + BT", "#1baf7a", True),
+    ("C_uni", "Uniform", "#2a78d6", False),
+    ("C_uni_bt", "Uniform + BT", "#2a78d6", True),
+    ("C_scheme1", "Scheme 1", "#eb6834", False),
+    ("C_scheme1_bt", "Scheme 1 + BT", "#eb6834", True),
+    ("C_scheme2", "Scheme 2", "#1baf7a", False),
+    ("C_scheme2_bt", "Scheme 2 + BT", "#1baf7a", True),
 ]
 BENCHMARKS = [("aime24", "AIME24"), ("amc23", "AMC23"), ("gameof24", "Game of 24")]
 ALL = "all"

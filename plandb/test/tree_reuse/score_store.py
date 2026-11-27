@@ -4,7 +4,7 @@ comparison set.
 The store (store.json, built by build_store.py from C0, without bindings) is read and not changed.
 For every eligible question, its C0 output gives the key (REL/FUNC labels per operation), the
 resolution score of each step on its path (0 when the verifier's reply had no output values), and
-its final-answer correctness from the offline scorer (run_stats/offline_score.py, not the judge).
+its final-answer correctness from the offline scorer (run_stats/offline_score.py).
 agentflow.models.ir.reuse.score_store adds them to the nodes as per-key totals N, R, E and end.
 The trees stay as they are, so runs with store.json and with the scored store follow the same nodes.
 

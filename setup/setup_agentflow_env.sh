@@ -34,6 +34,14 @@ uv pip install -r "$REPO_ROOT/setup/requirements_agentflow.txt"
 uv pip install torch==2.7.0 torchvision==0.22.0 torchaudio==2.7.0 --index-url https://download.pytorch.org/whl/cu128
 uv pip install transformers==4.53.3 vllm==0.9.2
 
+# The Wikipedia search tool ranks the passages of the pages it reads with a local embedding model
+# (sentence-transformers/all-mpnet-base-v2, about 0.4 GB; no API key). Download it to HF_HOME now, so the
+# runs do not download it when the tool is first called.
+echo
+echo "Downloading the Wikipedia tool's embedding model to $HF_HOME..."
+python -c 'from sentence_transformers import SentenceTransformer; SentenceTransformer("sentence-transformers/all-mpnet-base-v2"); print("  ok: sentence-transformers/all-mpnet-base-v2")' \
+    || die "Could not load sentence-transformers/all-mpnet-base-v2; see the error above."
+
 echo
 echo "Checking that both code trees import..."
 for tree in "$PLANDB_DIR" "$BASELINE_DIR"; do

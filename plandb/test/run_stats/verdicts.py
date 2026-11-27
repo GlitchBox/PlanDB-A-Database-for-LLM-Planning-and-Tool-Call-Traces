@@ -1,5 +1,5 @@
 """Per-question verdicts and the accuracy table of the reuse and backtracking experiments, scored
-offline from the output JSONs (offline_score.py's rules, no LLM judge).
+offline from the output JSONs (offline_score.py's model-free rules).
 
 For every run, one JSON with a verdict for each of the 370 questions: the question, the reference
 answer, what was read from the final answer, correct or not, the scorer's status, and the reasoning
@@ -25,7 +25,7 @@ from collections import Counter
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from offline_score import (LIST_MARKER, NUMBER, SCORERS, answer_region, candidates, eval_fraction,  # noqa: E402
-                           judge_verdicts, normalize_expr_text, to_number)
+                           normalize_expr_text, to_number)
 from runs import outputs  # noqa: E402
 
 LABEL = "ir_reuse_local_qwen38_t0_fp0_mt8192"
@@ -34,18 +34,18 @@ PLANDB = "plandb/test"
 RUNS = [  # (configuration, test dir under the root, results folder)
     ("B", BASELINE, "baseline_local_qwen38_t0_fp0_mt8192"),
     ("C0", PLANDB, LABEL),
-    ("C_all", PLANDB, LABEL + "_all-run1"),
-    ("C_all", PLANDB, LABEL + "_all-run2"),
-    ("C_all_bt", PLANDB, LABEL + "_all-bt-run1"),
-    ("C_all_bt", PLANDB, LABEL + "_all-bt-run2"),
-    ("C_sch1", PLANDB, LABEL + "_all-scheme1-run1"),
-    ("C_sch1", PLANDB, LABEL + "_all-scheme1-run2"),
-    ("C_sch1_bt", PLANDB, LABEL + "_all-scheme1-bt-run1"),
-    ("C_sch1_bt", PLANDB, LABEL + "_all-scheme1-bt-run2"),
-    ("C_sch2", PLANDB, LABEL + "_all-scheme2-run1"),
-    ("C_sch2", PLANDB, LABEL + "_all-scheme2-run2"),
-    ("C_sch2_bt", PLANDB, LABEL + "_all-scheme2-bt-run1"),
-    ("C_sch2_bt", PLANDB, LABEL + "_all-scheme2-bt-run2"),
+    ("C_uni", PLANDB, LABEL + "_all-run1"),
+    ("C_uni", PLANDB, LABEL + "_all-run2"),
+    ("C_uni_bt", PLANDB, LABEL + "_all-bt-run1"),
+    ("C_uni_bt", PLANDB, LABEL + "_all-bt-run2"),
+    ("C_scheme1", PLANDB, LABEL + "_all-scheme1-run1"),
+    ("C_scheme1", PLANDB, LABEL + "_all-scheme1-run2"),
+    ("C_scheme1_bt", PLANDB, LABEL + "_all-scheme1-bt-run1"),
+    ("C_scheme1_bt", PLANDB, LABEL + "_all-scheme1-bt-run2"),
+    ("C_scheme2", PLANDB, LABEL + "_all-scheme2-run1"),
+    ("C_scheme2", PLANDB, LABEL + "_all-scheme2-run2"),
+    ("C_scheme2_bt", PLANDB, LABEL + "_all-scheme2-bt-run1"),
+    ("C_scheme2_bt", PLANDB, LABEL + "_all-scheme2-bt-run2"),
 ]
 TASKS = {"aime24": 30, "amc23": 40, "gameof24": 300}
 
@@ -108,7 +108,7 @@ def explain_integer(output):
 
 
 def explain_gameof24(output):
-    """offline_score.score_gameof24, step by step, saying which expression was judged and why."""
+    """offline_score.score_gameof24, step by step, saying which expression was scored and why."""
     numbers = sorted(int(x) for x in re.search(r"\[([\d,\s]+)\]", output["query"]).group(1).split(","))
     text = output.get("direct_output") or ""
     region = LIST_MARKER.sub("", answer_region(text))
@@ -163,7 +163,6 @@ def reference(task, output):
 def score_run(root, test_dir, folder):
     questions, counts = {}, Counter()
     for task, n in TASKS.items():
-        judge = judge_verdicts(os.path.join(root, test_dir), task, folder)
         seen = 0
         for index, output in outputs(os.path.join(root, test_dir), task, folder):
             seen += 1
@@ -184,7 +183,6 @@ def score_run(root, test_dir, folder):
                 "reasoning": v["reasoning"] + (f" {note}" if note else ""),
                 "hand_checked": bool(v["status"] != "ok" or weak),
                 "answer_section": short(region, 600),
-                **({"llm_judge": judge.get(str(output.get("pid")))} if judge else {}),
             }
             counts[task] += v["correct"]
         if seen != n:
@@ -211,7 +209,7 @@ def main():
         summary["all"] = f"{sum(counts.values())}/{sum(TASKS.values())}"
         with open(os.path.join(args.out, f"{folder}.json"), "w") as f:
             json.dump({"run": folder, "configuration": config, "outputs": os.path.join(args.root, test_dir),
-                       "scorer": "run_stats/offline_score.py rules (no LLM judge)", "summary": summary,
+                       "scorer": "run_stats/offline_score.py rules (offline, model-free)", "summary": summary,
                        "questions": questions}, f, indent=1, ensure_ascii=False)
         totals.setdefault(config, []).append(counts)
         flagged[folder] = sum(q["status"] != "ok" for q in questions.values())
