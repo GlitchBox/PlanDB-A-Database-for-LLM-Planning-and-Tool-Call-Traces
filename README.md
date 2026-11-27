@@ -13,7 +13,6 @@ This repository is the artifact of the paper. It holds everything needed to repr
 - [Analyzing the paper's runs without a GPU](#analyzing-the-papers-runs-without-a-gpu)
 - [Running the experiments](#running-the-experiments)
 - [Analyzing the results](#analyzing-the-results)
-- [Checks that need no GPU](#checks-that-need-no-gpu)
 - [Differences from the paper's setup](#differences-from-the-papers-setup)
 - [Troubleshooting](#troubleshooting)
 
