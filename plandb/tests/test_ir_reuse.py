@@ -25,7 +25,6 @@ from agentflow.models.ir.reuse import (
     TreeStore,
     VERIFIER_NO_VALUES,
     build_store,
-    comparison_set,
     edge_key,
     forced_step,
     jaccard,
@@ -716,7 +715,6 @@ def test_score_store_adds_per_key_totals_and_keeps_the_trees(tmp_path):
     assert python_child["verifier_failed"] == ["gameof24/1"]
     assert scored["questions"]["gameof24/2"]["key"] == [["ADD"], ["POWER"]]
     assert "key" not in scored["questions"]["gameof24/3"]
-    assert comparison_set(scored) == ["gameof24/0", "gameof24/1", "gameof24/2"]  # the first node has two children
     with pytest.raises(ValueError):  # the outputs must be the ones the store was built from
         score_store(store, [("gameof24", 0, output_of(values=bindings("0"), steps=PATH_C), True)])
 
@@ -802,7 +800,7 @@ def test_scored_choice_needs_a_scored_store(tmp_path):
         score_store(build_store("C0", [], bindings=True), [])
 
 
-def test_score_store_script_writes_the_scored_store_and_q_star(tmp_path, monkeypatch, capsys):
+def test_score_store_script_writes_the_scored_store(tmp_path, monkeypatch, capsys):
     for task in ("aime24", "amc23", "gameof24"):
         make_baseline(tmp_path, task, 4)
         for i in range(4):
@@ -827,9 +825,8 @@ def test_score_store_script_writes_the_scored_store_and_q_star(tmp_path, monkeyp
     assert store.scored and not TreeStore(str(folder / "store.json")).scored
     # The test overwrote the answers: correct when i is odd.
     assert [store.questions[f"gameof24/{i}"]["offline_correct"] for i in range(4)] == [False, True, False, True]
-    q_star = json.loads((folder / "comparison_set.json").read_text())["questions"]
-    assert len(q_star) == 12  # paths A and B part after their shared first step
-    assert "comparison set Q*: 4" in capsys.readouterr().out
+    assert not (folder / "comparison_set.json").exists()
+    assert "Wrote" in capsys.readouterr().out
     with pytest.raises(SystemExit):  # does not overwrite
         module.main()
 

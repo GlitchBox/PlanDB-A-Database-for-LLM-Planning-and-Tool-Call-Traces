@@ -1,7 +1,7 @@
 #!/bin/bash
 # Builds the analysis environment (ANALYSIS_VENV in config.sh): the Qwen3.8 tokenizer (transformers,
-# tokenizers, jinja2 for the chat template) for the token counts, and matplotlib for the figure. The
-# other analysis scripts use the Python standard library only. No GPU is needed, and the analysis can run
+# tokenizers, jinja2 for the chat template) for the token counts. The other analysis scripts use the
+# Python standard library only. No GPU is needed, and the analysis can run
 # on another machine than the experiments (copy the repository with its results).
 #
 # Usage: bash setup/setup_analysis_env.sh
@@ -20,7 +20,7 @@ if [ ! -f "$ANALYSIS_VENV/bin/activate" ]; then
 fi
 # shellcheck source=/dev/null
 source "$ANALYSIS_VENV/bin/activate"
-uv pip install transformers tokenizers jinja2 matplotlib "huggingface_hub[cli]"
+uv pip install transformers tokenizers jinja2 "huggingface_hub[cli]"
 
 mkdir -p "$HF_HOME"
 echo "Loading the tokenizer of $MODEL (downloads its small files if they are not in $HF_HOME yet)..."

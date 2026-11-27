@@ -559,18 +559,6 @@ def score_store(store: Dict[str, Any],
     return {**head, "scoring": scoring, **{k: v for k, v in store.items() if k not in head}}
 
 
-def comparison_set(store: Dict[str, Any]) -> List[str]:
-    """Q*: the eligible questions whose baseline path passes a node (the root included) with two or
-    more children, where a scored choice could differ from a uniform one. Fixed by the store alone,
-    so it is the same for every run."""
-    chosen = set()
-    for tree in store["trees"].values():
-        for node in tree["nodes"].values():
-            if len(node["children"]) >= 2:
-                chosen.update(node["sources"])
-    return sorted(q for q in chosen if store["questions"].get(q, {}).get("eligible"))
-
-
 class TreeStore:
     """The merged store one run reads; it is never written."""
 

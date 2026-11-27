@@ -1,8 +1,7 @@
-"""Shared helpers for the run statistics scripts (count_llm_calls.py, count_tokens.py).
-
-A label's runs are the results folders named <label> or <label>_<suffix> (for example
-<label>_own-run1, <label>_other-run2) under test/<benchmark>/results/. Each run becomes one column
-of the output CSV, the bare label first.
+"""Helpers for reading runs: the output JSONs and question logs of a results folder, and the runs of a
+label (the results folders named <label> or <label>_<suffix>, for example <label>_all-run1, under
+test/<benchmark>/results/). Used by the plan store scripts (tree_reuse/) and by analysis/; the token CSV
+of analysis/lib/count_tokens.py has one column per run of a label, the bare label first.
 """
 
 import csv

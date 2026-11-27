@@ -20,11 +20,12 @@ server received them (thinking off). Output tokens:
 - JSON replies cut off at the output limit (they fail to parse at their end): exactly the limit.
 The CSV also counts the replies of each kind, and prompts that were missing.
 
-Run from plandb/test/, with a Python that has transformers and jinja2 (the analysis environment) and the
-model's tokenizer in HF_HOME:
-    python run_stats/count_tokens.py <label> [--test-dir <test folder>] [--out <file.csv>]
-for example <label> ir_reuse_local_qwen38_t0_fp0_mt8192 (C0 and the 12 reuse runs), or
-baseline_local_qwen38_t0_fp0_mt8192 with --test-dir ../../baseline/test. The default tokenizer is
+This is the data step of analysis/input_tokens.py and analysis/output_tokens.py, which read its CSVs
+(analysis/run_analysis.sh runs it). Run with a Python that has transformers and jinja2 (the analysis
+environment) and the model's tokenizer in HF_HOME:
+    python analysis/lib/count_tokens.py <label> --test-dir <root>/<plandb|baseline>/test --out <file.csv>
+for example <label> ir_reuse_local_qwen38_t0_fp0_mt8192 with --test-dir <root>/plandb/test (C0 and the 12
+reuse runs), and baseline_local_qwen38_t0_fp0_mt8192 with --test-dir <root>/baseline/test. The default tokenizer is
 Qwen/Qwen3.8-27B, the model of every agent.
 Without the tokenizer, --chars-per-token K gives a rough estimate instead (characters / K).
 """
@@ -35,10 +36,14 @@ import io
 import json
 import math
 import re
+import os
+import sys
 import tokenize
 from collections import defaultdict
 
-from runs import ALL, TEST_DIR, find_runs, outputs, question_log, write_csv
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
+                                "plandb", "test", "run_stats"))
+from runs import ALL, TEST_DIR, find_runs, outputs, question_log, write_csv  # noqa: E402
 
 SYSTEM_PROMPT = "You are a helpful, creative, and smart assistant."  # ChatVLLM.DEFAULT_SYSTEM_PROMPT
 EXECUTOR_MAX_TOKENS = 2048  # the executor calls the engine without max_tokens: the engine default
@@ -255,7 +260,7 @@ def question_tokens(counter, d, log, limit, stats):
 def main():
     parser = argparse.ArgumentParser(description="Compare input and output tokens per agent across the runs of a label.")
     parser.add_argument("label", help="e.g. ir_reuse_local_qwen38_t0_fp0_mt8192")
-    parser.add_argument("--test-dir", default=TEST_DIR, help="folder holding <benchmark>/results and logs (default: this test/ folder)")
+    parser.add_argument("--test-dir", default=TEST_DIR, help="folder holding <benchmark>/results and logs (default: plandb/test)")
     parser.add_argument("--benchmarks", nargs="*", help="only these benchmarks (default: every benchmark with a run)")
     parser.add_argument("--tokenizer", default="Qwen/Qwen3.8-27B", help="tokenizer name or path (found through HF_HOME)")
     parser.add_argument("--max-tokens", type=int, default=None,

@@ -1,5 +1,5 @@
 #!/bin/bash
-# Builds every kind of plan store from C0's trajectories (plandb/test/<benchmark>/results/<C0 folder>),
+# Builds the plan stores of the 14 runs from C0's trajectories (plandb/test/<benchmark>/results/<C0 folder>),
 # in plandb/test/tree_reuse/<C0 folder>/:
 #
 #   store.json            merged abstraction trees (one tree per abstract-query fingerprint; identical steps
@@ -8,16 +8,11 @@
 #   store_scored.json     store.json plus, on every node, the per-key totals N (visits), R (resolution) and
 #                         E (final-answer correctness from the offline scorer, run_stats/offline_score.py)
 #                         that scheme 1 and scheme 2 choose by. The scored runs (C_scheme1*, C_scheme2*) read it.
-#   comparison_set.json   Q*, the questions whose C0 path passes a node with two or more children.
-#                         Both written by tree_reuse/score_store.py.
-#   store_bindings.json   the store with the REL/FUNC values of each step on its edge (build_store.py
-#                         --bindings). None of the 14 runs reads it; it is built for completeness
-#                         (use it with --reuse-bindings yes).
+#                         tree_reuse/score_store.py.
 #
 # Usage: bash experiments/build_stores.sh [--paper]
 #   --paper   instead of building from the local C0, copy the stores built from the paper's C0
-#             (paper_data/stores/), so the reuse runs walk exactly the paper's trees. The bindings store
-#             is not part of the paper's data and is not copied.
+#             (paper_data/stores/), so the reuse runs walk exactly the paper's trees.
 # A store that already exists is kept (delete it to build it again). No GPU or model server is needed.
 
 set -euo pipefail
@@ -33,7 +28,7 @@ esac
 mkdir -p "$STORE_DIR"
 
 if [ "$FROM_PAPER" = yes ]; then
-    for f in store.json store_scored.json comparison_set.json; do
+    for f in store.json store_scored.json; do
         if [ -f "$STORE_DIR/$f" ]; then
             echo "$STORE_DIR/$f exists; kept."
         else
@@ -59,20 +54,11 @@ else
     python tree_reuse/build_store.py --label "$C0_RESULTS_LABEL"
 fi
 
-if [ -f "$STORE_DIR/store_scored.json" ] && [ -f "$STORE_DIR/comparison_set.json" ]; then
-    echo "store_scored.json and comparison_set.json exist; kept."
-elif [ -f "$STORE_DIR/store_scored.json" ] || [ -f "$STORE_DIR/comparison_set.json" ]; then
-    die "Only one of store_scored.json and comparison_set.json exists in $STORE_DIR; remove it to score the store again."
+if [ -f "$STORE_DIR/store_scored.json" ]; then
+    echo "store_scored.json exists; kept: $STORE_DIR/store_scored.json"
 else
-    echo "Scoring the store (store_scored.json, comparison_set.json)..."
+    echo "Scoring the store (store_scored.json)..."
     python tree_reuse/score_store.py --label "$C0_RESULTS_LABEL"
-fi
-
-if [ -f "$STORE_DIR/store_bindings.json" ]; then
-    echo "store_bindings.json exists; kept."
-else
-    echo "Building store_bindings.json (REL/FUNC values on the edges; not used by the 14 runs)..."
-    python tree_reuse/build_store.py --label "$C0_RESULTS_LABEL" --bindings
 fi
 
 echo

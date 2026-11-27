@@ -1,19 +1,20 @@
-"""Per-question verdicts and the accuracy table of the reuse and backtracking experiments, scored
-offline from the output JSONs (offline_score.py's model-free rules).
+"""Accuracy of the 14 runs, per run and per configuration (mean of its runs), for AIME24, AMC23, Game of 24
+and all 370 questions. Every answer is scored offline, without an LLM, from the run's output JSONs with the
+model-free rules of plandb/test/run_stats/offline_score.py:
+  - Game of 24: the first arithmetic expression in the answer section must use each of the question's
+    four numbers exactly once, only + - * / and parentheses, and equal 24 exactly (fractions);
+  - AIME24, AMC23: the final integer (an <answer> tag, a \\boxed{}, a line holding only the number, a bold
+    number, or the only number in the answer section) must equal the reference.
+Each cell is "correct (accuracy %)".
 
-For every run, one JSON with a verdict for each of the 370 questions: the question, the reference
-answer, what was read from the final answer, correct or not, the scorer's status, and the reasoning
-(which rule found the answer, and why it matches the reference or not). The verdicts are
-computed with the same steps as offline_score.SCORERS, and checked against them.
+With --verdicts <folder>, also writes one JSON per run with every question's verdict: the question, the
+reference answer, what was read from the final answer, correct or not, the scorer's status, and the
+reasoning (which rule found the answer and why it matches the reference or not). The verdicts are
+computed step by step and checked against offline_score.SCORERS.
 
-Runs: RUNS below, the 14 runs of the artifact (Baseline, C0 and the six reuse configurations twice), in
-this repository's layout: root is the repository's folder, the baseline's results are in
-baseline/test/<benchmark>/results/<folder> and the IR runs' in plandb/test/<benchmark>/results/<folder>.
-The other analysis scripts (calls_tables.py, inference_time.py, output_layout_tokens.py and
-analysis/cost_bars.py) take their runs from here too.
-
-Run from plandb/test/ (standard library only):
-    python run_stats/verdicts.py <repository folder> --out <folder for the JSONs>
+Run (standard library only):
+    python analysis/accuracy.py <root> [--verdicts <folder>]
+where <root> holds baseline/ and plandb/ with the runs' results (the repository, or paper_runs/).
 """
 
 import argparse
@@ -23,32 +24,10 @@ import re
 import sys
 from collections import Counter
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "lib"))
+from report import RUNS, TASKS, QUESTIONS, number, percent, print_tables, run_outputs  # noqa: E402  (adds run_stats to the path)
 from offline_score import (LIST_MARKER, NUMBER, SCORERS, answer_region, candidates, eval_fraction,  # noqa: E402
                            normalize_expr_text, to_number)
-from runs import outputs  # noqa: E402
-
-LABEL = "ir_reuse_local_qwen38_t0_fp0_mt8192"
-BASELINE = "baseline/test"  # under the repository folder
-PLANDB = "plandb/test"
-RUNS = [  # (configuration, test dir under the root, results folder)
-    ("B", BASELINE, "baseline_local_qwen38_t0_fp0_mt8192"),
-    ("C0", PLANDB, LABEL),
-    ("C_uni", PLANDB, LABEL + "_all-run1"),
-    ("C_uni", PLANDB, LABEL + "_all-run2"),
-    ("C_uni_bt", PLANDB, LABEL + "_all-bt-run1"),
-    ("C_uni_bt", PLANDB, LABEL + "_all-bt-run2"),
-    ("C_scheme1", PLANDB, LABEL + "_all-scheme1-run1"),
-    ("C_scheme1", PLANDB, LABEL + "_all-scheme1-run2"),
-    ("C_scheme1_bt", PLANDB, LABEL + "_all-scheme1-bt-run1"),
-    ("C_scheme1_bt", PLANDB, LABEL + "_all-scheme1-bt-run2"),
-    ("C_scheme2", PLANDB, LABEL + "_all-scheme2-run1"),
-    ("C_scheme2", PLANDB, LABEL + "_all-scheme2-run2"),
-    ("C_scheme2_bt", PLANDB, LABEL + "_all-scheme2-bt-run1"),
-    ("C_scheme2_bt", PLANDB, LABEL + "_all-scheme2-bt-run2"),
-]
-TASKS = {"aime24": 30, "amc23": 40, "gameof24": 300}
-
 
 def short(s, n=160):
     s = " ".join(str(s).split())
@@ -143,11 +122,7 @@ def explain_gameof24(output):
                          f"\"{expr}\"; it equals {value} exactly, {'which is 24: correct' if ok else 'not 24: wrong'}."}
 
 
-# Notes from checking the flagged verdicts by hand, where the rule's reasoning alone is misleading.
-CUT_OFF = "Hand check: the reply stops mid-reasoning and never states an answer (cut off at the output limit); wrong."
-# Notes from the hand checks of the paper's runs were keyed here by (run suffix, question); they describe
-# those runs' answers only, so none is attached to new runs.
-HAND_NOTES = {}
+# A note from checking a flagged verdict by hand, where the rule's reasoning alone is misleading.
 E_OVER_2023 = "Hand check: the stated answer is e/2023, not 1; wrong."
 
 EXPLAIN = {"aime24": explain_integer, "amc23": explain_integer, "gameof24": explain_gameof24}
@@ -162,19 +137,15 @@ def reference(task, output):
 
 def score_run(root, test_dir, folder):
     questions, counts = {}, Counter()
-    for task, n in TASKS.items():
-        seen = 0
-        for index, output in outputs(os.path.join(root, test_dir), task, folder):
-            seen += 1
+    for task in TASKS:
+        for index, output in run_outputs(root, test_dir, folder, task):
             v = EXPLAIN[task](output)
             check = SCORERS[task](output)
             if (check["correct"], check["status"], str(check["extracted"])) != (v["correct"], v["status"], str(v["extracted"])):
                 raise SystemExit(f"{folder} {task}/{index}: explanation {v} differs from the scorer {check}")
             region = answer_region(output.get("direct_output") or "")
             key = f"{task}/{index}"
-            note = HAND_NOTES.get((folder[len(LABEL):], key))
-            if key == "amc23/8" and re.search(r"\\frac\{e\}\{2023\}", region):
-                note = E_OVER_2023
+            note = E_OVER_2023 if key == "amc23/8" and re.search(r"\\frac\{e\}\{2023\}", region) else None
             weak = not v["correct"] and v["status"] == "ok" and re.search(r"line holding|bold|only number", v["reasoning"])
             questions[key] = {
                 "question": output.get("query"), **reference(task, output),
@@ -185,43 +156,29 @@ def score_run(root, test_dir, folder):
                 "answer_section": short(region, 600),
             }
             counts[task] += v["correct"]
-        if seen != n:
-            raise SystemExit(f"{folder}: {seen} outputs for {task}, expected {n}")
     return questions, counts
-
-
-def cell(c, n, runs):
-    c /= runs
-    return f"{c:g} ({100 * c / n:.1f}%)" if runs == 1 else f"{c:.1f} ({100 * c / n:.1f}%)"
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    parser.add_argument("root", help="the repository folder (holding baseline/ and plandb/)")
-    parser.add_argument("--out", required=True, help="folder for the per-run verdict JSONs")
+    parser.add_argument("root", help="the folder holding baseline/ and plandb/ with the runs' results")
+    parser.add_argument("--verdicts", help="also write every question's verdict, one JSON per run, to this folder")
     args = parser.parse_args()
-    os.makedirs(args.out, exist_ok=True)
 
-    totals, flagged = {}, Counter()
+    values = {}
     for config, test_dir, folder in RUNS:
         questions, counts = score_run(args.root, test_dir, folder)
-        summary = {t: f"{counts[t]}/{n}" for t, n in TASKS.items()}
-        summary["all"] = f"{sum(counts.values())}/{sum(TASKS.values())}"
-        with open(os.path.join(args.out, f"{folder}.json"), "w") as f:
-            json.dump({"run": folder, "configuration": config, "outputs": os.path.join(args.root, test_dir),
-                       "scorer": "run_stats/offline_score.py rules (offline, model-free)", "summary": summary,
-                       "questions": questions}, f, indent=1, ensure_ascii=False)
-        totals.setdefault(config, []).append(counts)
-        flagged[folder] = sum(q["status"] != "ok" for q in questions.values())
-        print(f"{folder}: {summary}, flagged {flagged[folder]}")
+        values[folder] = {**counts, "all": sum(counts.values())}
+        if args.verdicts:
+            os.makedirs(args.verdicts, exist_ok=True)
+            summary = {b: f"{values[folder][b]}/{n}" for b, n in QUESTIONS.items()}
+            with open(os.path.join(args.verdicts, f"{folder}.json"), "w") as f:
+                json.dump({"run": folder, "configuration": config, "outputs": os.path.join(args.root, test_dir),
+                           "scorer": "plandb/test/run_stats/offline_score.py rules (offline, model-free)",
+                           "summary": summary, "questions": questions}, f, indent=1, ensure_ascii=False)
 
-    n_all = sum(TASKS.values())
-    print("\n| Experiments | Runs | AIME24 (30) | AMC23 (40) | GameOf24 (300) | Mean accuracy (370) |")
-    print("|---|---|---|---|---|---|")
-    for config, runs in totals.items():
-        cells = [cell(sum(c[t] for c in runs), n, len(runs)) for t, n in TASKS.items()]
-        cells.append(cell(sum(sum(c.values()) for c in runs), n_all, len(runs)))
-        print(f"| {config} | {len(runs)} | " + " | ".join(cells) + " |")
+    print_tables("Accuracy: correct answers (accuracy %)", values,
+                 lambda c, b: f"{number(c)} ({percent(c, QUESTIONS[b])}%)")
 
 
 if __name__ == "__main__":

@@ -1,7 +1,6 @@
-"""Score every run of one or more labels offline (model-free rules, no LLM), and write the accuracies
-side by side to a CSV (one column per run).
+"""The offline (model-free) scorer: SCORERS[benchmark](output JSON) -> {"correct", "status", "extracted", ...}.
 
-Benchmarks scored (others are skipped):
+Benchmarks scored:
 - gameof24: the first arithmetic expression in the final answer section must use each of the
   question's four numbers exactly once, only + - * / and parentheses, and equal 24 exactly
   (computed with fractions). List numbers opening a line ("1. ") are not part of an expression.
@@ -11,28 +10,15 @@ Benchmarks scored (others are skipped):
   holding only the number, a bold number, or the only number in the answer section; failing those,
   the last of several numbers (flagged "ambiguous"). Decimals equal to an integer count as that
   integer ("$50.00" is 50).
-Answers that cannot be read are scored wrong and flagged with a status other than "ok"; the CSV
-counts them so they can be checked by hand.
+Answers that cannot be read are scored wrong and flagged with a status other than "ok".
 
-The CSV has one row per benchmark (and "all"), statistic, and one column per run. --details writes
-every question's verdict (correct, status, extracted, value) as JSON.
-
-Run from plandb/test/ (standard library only):
-    python run_stats/offline_score.py <label> [<label> ...] [--test-dir <dir> ...] [--out <file.csv>] [--details <file.json>]
-Every label is looked up in every --test-dir, so runs kept in separate folders go in one CSV:
-    python run_stats/offline_score.py baseline_local_qwen38_t0_fp0_mt8192 ir_reuse_local_qwen38_t0_fp0_mt8192 \\
-        --test-dir ../../baseline/test .
+Used by tree_reuse/build_store.py and tree_reuse/score_store.py (each question's correctness in the plan
+stores) and by analysis/accuracy.py.
 """
 
-import argparse
 import ast
-import json
-import os
 import re
-from collections import Counter, defaultdict
 from fractions import Fraction
-
-from runs import ALL, TEST_DIR, find_runs, outputs, write_csv
 
 
 def answer_region(text):
@@ -177,78 +163,3 @@ def score_integer(output):
 
 
 SCORERS = {"aime24": score_integer, "amc23": score_integer, "gameof24": score_gameof24}
-
-
-def main():
-    parser = argparse.ArgumentParser(description="Score the runs of one or more labels offline.")
-    parser.add_argument("labels", nargs="+", help="e.g. ir_reuse_local_qwen38_t0_fp0_mt8192")
-    parser.add_argument("--test-dir", nargs="+", default=[TEST_DIR],
-                        help="folders holding <benchmark>/results; every label is looked up in each (default: this test/ folder)")
-    parser.add_argument("--benchmarks", nargs="*", help=f"only these benchmarks (default: every one of {', '.join(SCORERS)} with a run)")
-    parser.add_argument("--out", default=None, help="CSV file (default: <label>_offline_scores.csv, or offline_scores.csv for several labels)")
-    parser.add_argument("--details", default=None, help="also write every question's verdict to this JSON file")
-    args = parser.parse_args()
-
-    wanted = [b for b in (args.benchmarks or SCORERS) if b in SCORERS]
-    where, benchmarks = {}, set()  # run -> test dir
-    for label in args.labels:
-        for test_dir in args.test_dir:
-            runs, found_in = find_runs(label, test_dir, wanted)
-            for run in runs:
-                if run in where and where[run] != test_dir:
-                    raise SystemExit(f"Run {run} is in both {where[run]} and {test_dir}")
-                where.setdefault(run, test_dir)
-            benchmarks.update(found_in)
-    if not where:
-        raise SystemExit(f"No results folder named {' or '.join(args.labels)} (or <label>_*) under {', '.join(args.test_dir)}")
-    runs, benchmarks = list(where), sorted(benchmarks)
-
-    details = {}
-    n = defaultdict(lambda: defaultdict(int))  # (benchmark, statistic) -> run -> count
-    for run in runs:
-        details[run] = {"test_dir": os.path.abspath(where[run]), "questions": {}}
-        for task in benchmarks:
-            for index, d in outputs(where[run], task, run):
-                r = SCORERS[task](d)
-                details[run]["questions"][f"{task}/{index}"] = r
-                n[(task, "questions")][run] += 1
-                n[(task, "correct")][run] += r["correct"]
-                if r["status"] != "ok":
-                    n[(task, f"flagged: {r['status']}")][run] += 1
-
-    flags = sorted({k[1] for k in n if k[1].startswith("flagged: ")})
-    rows, table = [], defaultdict(dict)  # table: run -> column -> printed cell
-    for b in [ALL] + benchmarks:
-        tasks = benchmarks if b == ALL else [b]
-        have = [r for r in runs if all(n[(t, "questions")].get(r) for t in tasks)]
-        total = lambda key, r: sum(n[(t, key)][r] for t in tasks)
-        accuracy = {r: 100 * total("correct", r) / total("questions", r) for r in have}
-        rows.append(((b, "questions"), {r: total("questions", r) for r in have}))
-        rows.append(((b, "correct"), {r: total("correct", r) for r in have}))
-        rows.append(((b, "accuracy (%)"), accuracy))
-        for r in have:
-            table[r][b] = f"{total('correct', r)}/{total('questions', r)} ({accuracy[r]:.2f}%)"
-        if b == ALL:
-            mean = {r: sum(100 * n[(t, "correct")][r] / n[(t, "questions")][r] for t in tasks) / len(tasks) for r in have}
-            rows.append(((b, "mean of benchmark accuracies (%)"), mean))
-            for r in have:
-                table[r]["mean"] = f"{mean[r]:.2f}%"
-        for key in flags:
-            rows.append(((b, key), {r: total(key, r) for r in have}))
-
-    out = args.out or (f"{args.labels[0]}_offline_scores.csv" if len(args.labels) == 1 else "offline_scores.csv")
-    write_csv(out, ["benchmark", "statistic"], rows, runs)
-    if args.details:
-        with open(args.details, "w") as f:
-            json.dump({"method": __doc__.split("\n\n")[1], "runs": details}, f, indent=1)
-
-    columns = benchmarks + [ALL, "mean"]
-    print("| run | " + " | ".join(benchmarks) + " | all | mean of benchmarks |")
-    print("|---" * (len(columns) + 1) + "|")
-    for run in runs:
-        print(f"| {run} | " + " | ".join(table[run].get(c, "") for c in columns) + " |")
-    print(f"\nwrote {out}" + (f" and {args.details}" if args.details else ""))
-
-
-if __name__ == "__main__":
-    main()

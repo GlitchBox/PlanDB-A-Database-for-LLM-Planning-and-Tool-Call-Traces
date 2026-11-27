@@ -101,6 +101,6 @@ for MODEL_SPEC in "${MODELS[@]}"; do
         parallel -j $THREADS run_task ::: "${indices[@]}"
     fi
 
-    # Scores: the answers are scored offline, without an LLM, by plandb/test/run_stats/offline_score.py
-    # and verdicts.py (see README.md).
+    # Scores: the answers are scored offline, without an LLM, by analysis/accuracy.py with the rules of
+    # plandb/test/run_stats/offline_score.py (see README.md).
 done

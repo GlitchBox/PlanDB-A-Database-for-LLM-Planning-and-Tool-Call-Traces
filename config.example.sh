@@ -15,7 +15,7 @@ AGENTFLOW_VENV="$REPO_ROOT/envs/agentflow"
 # environment pins vLLM 0.9.2, as per the original AgentFlow implementation, which cannot load Qwen3.8).
 VLLM_VENV="$REPO_ROOT/envs/vllm"
 
-# Virtual environment of the analysis (tokenizer and matplotlib only).
+# Virtual environment of the analysis (the tokenizer for the token counts).
 ANALYSIS_VENV="$REPO_ROOT/envs/analysis"
 
 # Hugging Face cache: the model weights (about 56 GB) and the tokenizer that the token counts use.

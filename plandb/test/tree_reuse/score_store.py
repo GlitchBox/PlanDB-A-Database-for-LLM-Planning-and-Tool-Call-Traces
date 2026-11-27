@@ -1,5 +1,4 @@
-"""Extend the merged store with the totals the node scoring experiment chooses by, and fix its
-comparison set.
+"""Extend the merged store with the totals the scored choice rules (scheme 1 and scheme 2) choose by.
 
 The store (store.json, built by build_store.py from C0, without bindings) is read and not changed.
 For every eligible question, its C0 output gives the key (REL/FUNC labels per operation), the
@@ -8,10 +7,7 @@ its final-answer correctness from the offline scorer (run_stats/offline_score.py
 agentflow.models.ir.reuse.score_store adds them to the nodes as per-key totals N, R, E and end.
 The trees stay as they are, so runs with store.json and with the scored store follow the same nodes.
 
-Writes, next to the store:
-- store_scored.json: the scored store (--reuse-choice scheme1 and scheme2 need it);
-- comparison_set.json: Q*, the questions whose C0 path passes a node with two or more children,
-  fixed before any run of the experiment.
+Writes store_scored.json next to the store (--reuse-choice scheme1 and scheme2 need it).
 
 Run from test/ after the store has been built:
     python tree_reuse/score_store.py --label <C0 results label>
@@ -21,9 +17,7 @@ import argparse
 import json
 import os
 import sys
-from collections import Counter
-
-from agentflow.models.ir.reuse import comparison_set, score_store
+from agentflow.models.ir.reuse import score_store
 
 TEST_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RUN_STATS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "run_stats")
@@ -59,10 +53,8 @@ def main() -> None:
     folder = os.path.join(TEST_DIR, "tree_reuse", args.label)
     store_path = args.store or os.path.join(folder, "store.json")
     out = os.path.join(os.path.dirname(store_path), "store_scored.json")
-    q_star_path = os.path.join(os.path.dirname(store_path), "comparison_set.json")
-    for path in (out, q_star_path):
-        if os.path.exists(path):
-            sys.exit(f"{path} already exists; remove it to score the store again.")
+    if os.path.exists(out):
+        sys.exit(f"{out} already exists; remove it to score the store again.")
     with open(store_path) as f:
         store = json.load(f)
     if store.get("baseline_label") != args.label:
@@ -72,7 +64,6 @@ def main() -> None:
     outputs = [entry for task in TASKS
                for entry in baseline_outputs(task, os.path.join(TEST_DIR, task, "results", args.label), scorers[task])]
     scored = score_store(store, outputs)
-    q_star = comparison_set(scored)
 
     eligible = [q for q in scored["questions"].values() if q["eligible"]]
     nodes = [n for t in scored["trees"].values() for i, n in t["nodes"].items() if "rows" in n]
@@ -80,21 +71,15 @@ def main() -> None:
     print(f"Scored {len(eligible)} eligible questions: {scored['scoring']['visits']} visits on {len(nodes)} nodes, "
           f"{rows} key rows ({rows / max(len(nodes), 1):.1f} per node); "
           f"verifier replies without output values: {scored['scoring']['verifier_failures']}")
-    in_q_star = Counter(q.split("/")[0] for q in q_star)
     for task in TASKS:
         entries = [q for q in eligible if q["task"] == task]
         keys = {json.dumps(q["key"]) for q in entries}
         print(f"{task}: {len(entries)} eligible, {sum(q['offline_correct'] for q in entries)} correct (offline), "
-              f"{len(keys)} distinct keys; comparison set Q*: {in_q_star[task]}")
+              f"{len(keys)} distinct keys")
 
     with open(out, "w") as f:
         json.dump(scored, f, indent=1, ensure_ascii=False)
-    with open(q_star_path, "w") as f:
-        json.dump({"baseline_label": args.label, "store": os.path.abspath(store_path),
-                   "definition": "eligible questions whose C0 path passes a node (the root included) "
-                                 "with two or more children",
-                   "questions": q_star}, f, indent=1)
-    print(f"Wrote {out} and {q_star_path} ({len(q_star)} questions)")
+    print(f"Wrote {out}")
 
 
 if __name__ == "__main__":
